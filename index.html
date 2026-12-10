@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StudyBytes - free CompTIA A+ Core 1 practice exams</title><meta name="description" content="StudyBytes: free CompTIA A+ Core 1 practice exams, help-desk tickets and visual explanations."><meta property="og:title" content="Free CompTIA A+ Core 1 practice exams"><meta property="og:description" content="Timed practice exams, real help-desk tickets and diagrams that explain every answer."><meta property="og:type" content="website"><meta property="og:site_name" content="StudyBytes"><meta property="og:url" content="https://kfjg9pyhz4-svg.github.io/studybytes/"><meta property="og:image" content="https://kfjg9pyhz4-svg.github.io/studybytes/og-image.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://kfjg9pyhz4-svg.github.io/studybytes/og-image.png"><meta name="theme-color" content="#0b1020"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%233b82f6%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 font-family=%27sans-serif%27 font-weight=%27bold%27 fill=%27white%27 text-anchor=%27middle%27%3EA+%3C/text%3E%3C/svg%3E"><style>:root{--bg:#0b1020;--card:#151b2e;--card2:#1c2440;--tx:#e6e9f2;--mut:#94a3b8;--ac:#3b82f6;--ok:#22c55e;--bad:#ef4444;--warn:#f59e0b;--bd:#27304d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+header{display:flex;align-items:center;gap:16px;padding:12px 24px;background:#0e1428;border-bottom:1px solid var(--bd);position:sticky;top:0;z-index:5}
+header h1{font-size:18px;margin:0;cursor:pointer}header h1 span{color:var(--ac)}
+header nav{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+button,.btn{background:var(--card2);color:var(--tx);border:1px solid var(--bd);padding:9px 16px;border-radius:10px;font-size:15px;cursor:pointer;font-family:inherit}
+button:hover{border-color:var(--ac)}button.pri{background:var(--ac);border-color:var(--ac);font-weight:600}button.ok{background:var(--ok);border-color:var(--ok);color:#052e14;font-weight:600}button:disabled{opacity:.4;cursor:default}
+main{max-width:1100px;margin:0 auto;padding:24px}
+h2{margin:0 0 4px}.mut{color:var(--mut)}.sm{font-size:13px}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px}
+.card.click{cursor:pointer;transition:.15s}.card.click:hover{border-color:var(--ac);transform:translateY(-2px)}
+.big{font-size:40px;font-weight:700}
+.bar{height:12px;background:#0b1020;border-radius:6px;overflow:hidden}.bar>i{display:block;height:100%;border-radius:6px}
+.row{display:flex;align-items:center;gap:12px}.sp{flex:1}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;background:#0b1020;border:1px solid var(--bd)}
+.opt{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;margin:8px 0;border:2px solid var(--bd);border-radius:12px;cursor:pointer;background:var(--card2)}
+.opt:hover{border-color:var(--ac)}.opt.sel{border-color:var(--ac);background:#1e2d5a}
+.opt.right{border-color:var(--ok);background:#0f2d1c}.opt.wrong{border-color:var(--bad);background:#341418}
+.opt b{min-width:24px;height:24px;border-radius:50%;background:#0b1020;display:grid;place-items:center;font-size:13px}
+.qhead{display:flex;gap:10px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+.qtext{font-size:19px;font-weight:600;margin:6px 0 14px}
+.timer{font-variant-numeric:tabular-nums;font-weight:700}.timer.low{color:var(--bad)}
+.nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.nav button{width:38px;height:38px;padding:0;border-radius:8px;font-size:13px}
+.nav .done{background:#1e2d5a;border-color:var(--ac)}.nav .flag{border-color:var(--warn);box-shadow:inset 0 0 0 2px var(--warn)}.nav .cur{outline:2px solid #fff}
+.fb{margin-top:16px;padding:14px;border-radius:12px;border:1px solid var(--bd)}.fb.good{background:#0f2d1c;border-color:var(--ok)}.fb.bad{background:#341418;border-color:var(--bad)}
+.diag{margin-top:14px;background:#0f1530;border:1px solid var(--bd);border-radius:14px;padding:14px}
+.diag h4{margin:0 0 8px;color:#c7d2fe}.diag svg{width:100%;height:auto;display:block}.diag p{margin:8px 0 0;color:var(--mut);font-size:14px}
+svg text{fill:#e6e9f2;font:13px system-ui,sans-serif}svg text.b{font-weight:700;font-size:14px}svg text.sm{font-size:11.5px}
+.order-item{display:flex;gap:10px;align-items:center}.order-item .num{min-width:28px;height:28px;border-radius:50%;background:#0b1020;display:grid;place-items:center;font-weight:700}
+.order-item.picked .num{background:var(--ac)}
+select{background:#0b1020;color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:8px;font-size:15px;max-width:100%}
+.mrow{display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--bd);flex-wrap:wrap}.mrow>span{flex:1;min-width:140px;font-weight:600}
+.ticket{border-left:6px solid var(--warn)}.ticket.High{border-left-color:var(--bad)}.ticket.Low{border-left-color:var(--ok)}
+.hint{background:#1a2142;border:1px dashed var(--ac);padding:10px 14px;border-radius:10px;margin:12px 0}
+.score{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.pass{color:var(--ok)}.fail{color:var(--bad)}
+.lib{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.lib .card{padding:12px}.lib .card svg{width:100%}
+input[type=search]{background:#0b1020;color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:9px 14px;font-size:15px;width:260px}
+@media(max-width:640px){main{padding:12px}header{padding:10px 12px}.qtext{font-size:17px}}
+
+.stream{display:grid;grid-template-columns:2fr 1fr;gap:16px;align-items:start}
+.stream .qtext{font-size:28px;line-height:1.3}.stream .opt{font-size:21px;padding:16px 18px}
+.side{text-align:center}.score2{display:flex;justify-content:center;align-items:center;gap:22px}.score2 b{font-size:46px}.vs{color:var(--mut);font-weight:700}
+.stimer{font-size:84px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1;margin:6px 0}.stimer.low{color:var(--bad)}
+@media(max-width:900px){.stream{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><h1 id="nav-home"><span>Study</span>Bytes <small style="color:#94a3b8;font-weight:400">A+ Core 1 trainer</small></h1>
+<nav><button id="nav-home2" onclick="document.getElementById('nav-home').click()">Home</button><button id="nav-tickets">🎫 Tickets</button><button id="nav-lib">🖼 Visual library</button></nav></header>
+<main id="app"></main>
+<footer style="max-width:1100px;margin:0 auto;padding:8px 24px 32px;color:#64748b;font-size:12px">Independent study tool, not affiliated with or endorsed by CompTIA. CompTIA and CompTIA A+ are trademarks of CompTIA, Inc. Practice questions are original and for study only. Your progress is stored only in your own browser.</footer>
+<script>
+// ===== Visual library: simple SVG diagrams =====
+const P={bl:'#3b82f6',gr:'#22c55e',rd:'#ef4444',am:'#f59e0b',pu:'#8b5cf6',cy:'#06b6d4',gy:'#334155',pk:'#ec4899',dk:'#0f172a'};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function tx(x,y,s,o={}){const L=String(s).split('\n'),lh=o.lh||15;
+ return `<text x="${x}" y="${y-(L.length-1)*lh/2}" text-anchor="${o.a||'middle'}" ${o.c?`class="${o.c}"`:''} ${o.f?`style="fill:${o.f}"`:''}>`+L.map((l,i)=>`<tspan x="${x}" dy="${i?lh:0}">${esc(l)}</tspan>`).join('')+'</text>';}
+function bx(x,y,w,h,s,fill=P.bl,o={}){return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${o.r??8}" fill="${fill}" fill-opacity="${o.op??.9}" ${o.st?`stroke="${o.st}" stroke-width="2"`:''}/>`+(s===''?'':tx(x+w/2,y+h/2+4,s,o));}
+function ar(x1,y1,x2,y2,c='#94a3b8',dash){return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="2" marker-end="url(#ah)" ${dash?'stroke-dasharray="5 4"':''}/>`;}
+function ln(x1,y1,x2,y2,c='#64748b',w=2){return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}"/>`;}
+const DEF='<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#94a3b8"/></marker></defs>';
+const S=(h,inner,w=640)=>`<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${DEF}${inner}</svg>`;
+const DG={};
+const add=(k,title,caption,svg)=>{DG[k]={title,caption,svg};};
+
+// 1 Troubleshooting method
+add('method','The 6-step CompTIA troubleshooting method','Always in this order. If the theory fails in step 3, go back to step 2 (or escalate).',
+S(270,[
+ bx(20,30,180,70,'1  Identify\nthe problem',P.bl),bx(230,30,180,70,'2  Establish a theory\n(probable cause)',P.pu),bx(440,30,180,70,'3  Test the theory\nto confirm',P.cy),
+ bx(440,150,180,70,'4  Plan of action\n& implement fix',P.am),bx(230,150,180,70,'5  Verify full function\n+ prevent repeats',P.gr),bx(20,150,180,70,'6  Document\nfindings & actions',P.pk),
+ ar(200,65,228,65),ar(410,65,438,65),ar(530,100,530,148),ar(438,185,412,185),ar(228,185,202,185),
+ `<path d="M530 28 C530 14, 320 14, 320 28" fill="none" stroke="${P.rd}" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah)"/>`,
+ tx(425,15,'theory wrong? try a new one / escalate',{f:P.rd,c:'sm'}),
+ tx(110,245,'Ask questions, back up data,\nnote recent changes',{c:'sm'}),tx(530,245,'Fix only after the theory is confirmed',{c:'sm'})].join('')));
+
+// 2 OSI
+add('osi','OSI model (7 layers)','Bottom-up: Please Do Not Throw Sausage Pizza Away (Physical -> Application).',
+S(300,[['7  Application','HTTP, HTTPS, DNS, SMTP',P.pu],['6  Presentation','Encryption, formats (JPEG)',P.pu],['5  Session','Opens/closes sessions',P.pu],['4  Transport','TCP / UDP, ports',P.bl],['3  Network','IP addresses, ROUTER',P.cy],['2  Data Link','MAC addresses, SWITCH',P.gr],['1  Physical','Cables, Wi-Fi radio, HUB',P.am]].map((r,i)=>bx(20,8+i*40,220,35,r[0],r[2])+tx(260,8+i*40+22,r[1],{a:'start'})).join('')));
+
+// 3 Ports
+add('ports','Must-know TCP/UDP ports','Red = sent in clear text (insecure). Green = encrypted. Blue = other services.',
+(()=>{const L=[['20/21','FTP','r'],['22','SSH / SFTP','g'],['23','Telnet','r'],['25','SMTP','r'],['53','DNS','b'],['67/68','DHCP','b'],['80','HTTP','r'],['110','POP3','r'],['143','IMAP','r'],['161/162','SNMP','b'],['389','LDAP','b'],['443','HTTPS','g'],['445','SMB','b'],['3389','RDP','b'],['993','IMAPS','g'],['995','POP3S','g']];
+ const C={r:P.rd,g:P.gr,b:P.bl};return S(290,L.map((p,i)=>bx(10+(i%4)*157,8+Math.floor(i/4)*62,148,54,p[0]+'\n'+p[1],C[p[2]],{lh:17})).join(''));})());
+
+// 4 TCP vs UDP
+add('tcpudp','TCP vs UDP','TCP = reliable phone call (handshake, confirmations). UDP = shouting a message (fast, no confirmation: video, VoIP, DNS).',
+S(290,[tx(160,18,'TCP (connection-oriented)',{c:'b'}),tx(480,18,'UDP (connectionless)',{c:'b'}),
+ bx(50,30,70,28,'Client',P.bl),bx(200,30,70,28,'Server',P.gr),ln(85,58,85,270),ln(235,58,235,270),
+ ar(85,90,233,90,P.am),tx(160,84,'SYN',{c:'sm'}),ar(233,125,87,125,P.am),tx(160,119,'SYN-ACK',{c:'sm'}),ar(85,160,233,160,P.am),tx(160,154,'ACK',{c:'sm'}),
+ ar(85,200,233,200,P.gr),tx(160,194,'data',{c:'sm'}),ar(233,235,87,235,P.gr),tx(160,229,'ACK (received)',{c:'sm'}),
+ bx(410,30,70,28,'Client',P.bl),bx(560,30,70,28,'Server',P.gr),ln(445,58,445,270),ln(595,58,595,270),
+ ar(445,110,593,110,P.am),tx(520,104,'data',{c:'sm'}),ar(445,150,593,150,P.am),tx(520,144,'data',{c:'sm'}),ar(445,190,593,190,P.am),tx(520,184,'data',{c:'sm'}),
+ tx(520,235,'No handshake, no ACK\nlost data is not resent',{c:'sm',f:P.rd})].join('')));
+
+// 5 DHCP DORA
+add('dora','DHCP: D-O-R-A','Client has no IP yet, so it shouts to everyone (broadcast). Server leases an IP + mask + gateway + DNS.',
+S(260,[bx(40,10,120,34,'Client (PC)',P.bl),bx(480,10,120,34,'DHCP server',P.gr),ln(100,44,100,250),ln(540,44,540,250),
+ ar(102,80,538,80,P.am),tx(320,73,'D - DISCOVER  "Anyone have an IP for me?" (broadcast)',{c:'sm'}),
+ ar(538,125,102,125,P.gr),tx(320,118,'O - OFFER  "Here, take 192.168.1.50"',{c:'sm'}),
+ ar(102,170,538,170,P.am),tx(320,163,'R - REQUEST  "Yes please, I\'ll take it"',{c:'sm'}),
+ ar(538,215,102,215,P.gr),tx(320,208,'A - ACKNOWLEDGE  "It\'s yours for the lease time"',{c:'sm'})].join('')));
+
+// 6 DNS
+add('dns','DNS = the internet phone book','Names to IPs. Wrong DNS = "can ping 8.8.8.8 but websites will not open".',
+S(260,[bx(10,40,100,50,'Your PC\n"google.com?"',P.bl),bx(190,40,110,50,'DNS server\n(resolver)',P.gr),bx(370,10,110,34,'Root servers',P.gy),bx(370,60,110,34,'.com (TLD)',P.gy),bx(370,110,110,34,'Authoritative',P.gy),
+ ar(110,60,188,60),ar(300,52,368,30,'#94a3b8',1),ar(300,66,368,77,'#94a3b8',1),ar(300,80,368,127,'#94a3b8',1),ar(190,80,112,80,P.gr),tx(150,110,'142.250.80.46',{c:'sm',f:P.gr}),
+ tx(10,170,'Record types:',{a:'start',c:'b'}),tx(10,192,'A = name -> IPv4     AAAA = name -> IPv6     CNAME = alias     MX = mail server     TXT = text/SPF     PTR = IP -> name',{a:'start',c:'sm'}),
+ tx(10,225,'If the DNS server is wrong/down: use ipconfig /flushdns, check DNS settings, try 8.8.8.8 or 1.1.1.1',{a:'start',c:'sm',f:P.am})].join('')));
+
+// 7 IP ranges
+add('ip','Private, APIPA & special IP addresses','Private ranges never route on the internet. 169.254.x.x means DHCP failed.',
+S(300,[['10.0.0.0 - 10.255.255.255','Private (Class A) /8',P.gr],['172.16.0.0 - 172.31.255.255','Private (Class B) /12',P.gr],['192.168.0.0 - 192.168.255.255','Private (Class C) /16 - home routers',P.gr],
+ ['169.254.x.x','APIPA: self-assigned, DHCP FAILED, no internet',P.rd],['127.0.0.1  (IPv6: ::1)','Loopback: tests your own NIC/TCP-IP stack',P.am],['fe80::','IPv6 link-local (auto, local network only)',P.pu],['Anything else','Public IP (assigned by your ISP)',P.bl]].map((r,i)=>bx(10,8+i*41,260,36,r[0],r[2],{c:'sm'})+tx(285,8+i*41+22,r[1],{a:'start'})).join('')));
+
+// 8 Subnet
+add('subnet','IP address & subnet mask','The mask says which part is the NETWORK and which part is the HOST. /24 = 24 ones.',
+S(250,[tx(320,20,'IPv4 = 4 octets x 8 bits = 32 bits',{c:'b'}),
+ [192,168,1,10].map((o,i)=>bx(40+i*140,35,125,50,String(o),i<3?P.bl:P.gr,{c:'b'})).join(''),
+ [255,255,255,0].map((o,i)=>bx(40+i*140,115,125,50,String(o),i<3?P.bl:P.gr,{c:'b'})).join(''),
+ tx(320,102,'IP address',{c:'sm'}),tx(320,182,'Subnet mask 255.255.255.0  =  /24',{c:'sm'}),
+ tx(230,205,'blue = NETWORK part (must match)',{f:P.bl}),tx(480,205,'green = HOST part (unique)',{f:P.gr}),
+ tx(320,235,'Default gateway = the router IP (door to other networks), e.g. 192.168.1.1',{c:'sm',f:P.am})].join('')));
+
+// 9 Wi-Fi standards
+add('wifi','Wi-Fi standards','Bars are not exactly to scale. Newer = faster. 2.4 GHz reaches farther, 5 GHz is faster.',
+S(290,[['802.11b','2.4 GHz','11 Mbps',60],['802.11a','5 GHz','54 Mbps',72],['802.11g','2.4 GHz','54 Mbps',72],['802.11n (Wi-Fi 4)','2.4 + 5 GHz','600 Mbps',140],['802.11ac (Wi-Fi 5)','5 GHz','~3.5 Gbps',260],['802.11ax (Wi-Fi 6/6E)','2.4/5/(6) GHz','~9.6 Gbps',380]].map((r,i)=>tx(10,28+i*44,r[0],{a:'start',c:'b'})+tx(10,44+i*44,r[1],{a:'start',c:'sm'})+bx(190,14+i*44,r[3],30,r[2],[P.gy,P.cy,P.pu,P.bl,P.gr,P.am][i],{c:'sm',r:5})).join('')));
+
+// 10 Wi-Fi range & channels
+add('wifirange','2.4 GHz vs 5 GHz (and channels)','2.4 GHz: farther, slower, crowded. 5 GHz: shorter range, faster. Use non-overlapping channels 1, 6, 11 on 2.4 GHz.',
+S(290,[`<circle cx="130" cy="110" r="105" fill="${P.am}" fill-opacity=".18" stroke="${P.am}"/>`,`<circle cx="130" cy="110" r="58" fill="${P.gr}" fill-opacity=".25" stroke="${P.gr}"/>`,bx(100,95,60,30,'Router',P.bl,{c:'sm'}),
+ tx(130,150,'5 GHz: fast',{c:'sm',f:P.gr}),tx(130,215,'2.4 GHz: reaches farther, passes walls better',{c:'sm',f:P.am}),
+ tx(300,30,'2.4 GHz channels (20 MHz wide, overlapping)',{a:'start',c:'b'}),
+ Array.from({length:11},(_,i)=>bx(300+i*30,55,28,50,String(i+1),[1,6,11].includes(i+1)?P.gr:P.gy,{c:'sm',r:4})).join(''),
+ tx(300,135,'Use only 1, 6, 11 so neighbours do not overlap',{a:'start',c:'sm',f:P.gr}),
+ tx(300,170,'Security: WPA3 > WPA2 (AES) > WPA (TKIP) > WEP (broken)',{a:'start',c:'sm'}),tx(300,192,'Also: change SSID/password, disable WPS, update firmware',{a:'start',c:'sm'}),
+ tx(300,225,'Interference: microwaves, cordless phones, Bluetooth',{a:'start',c:'sm',f:P.rd})].join('')));
+
+// 11 Cables
+add('cables','Network cables','Copper: Cat5e/6/6a (RJ45, max 100 m). Fiber: light, long distance, immune to EMI. Coax: cable TV/modem (F-connector).',
+S(300,[['Cat5e','1 Gbps / 100 m',70,P.gy],['Cat6','10 Gbps up to 55 m (1G to 100 m)',140,P.bl],['Cat6a','10 Gbps / 100 m (shielded)',220,P.cy],['Cat8','25-40 Gbps / 30 m (data center)',330,P.pu]].map((r,i)=>tx(10,30+i*38,r[0],{a:'start',c:'b'})+bx(80,14+i*38,r[2],30,'',r[3],{r:5})+tx(88+r[2],34+i*38,r[1],{a:'start',c:'sm'})).join('')+
+ bx(10,175,300,52,'Single-mode fiber: tiny core, laser,\nVERY long distance (km), yellow jacket',P.am,{c:'sm',lh:16})+bx(330,175,300,52,'Multi-mode fiber: bigger core, LED,\nshort distance (buildings), orange/aqua',P.cy,{c:'sm',lh:16})+
+ bx(10,240,300,44,'Coax (RG-6): cable TV / cable modem',P.gy,{c:'sm'})+bx(330,240,300,44,'Twisted pair STP/UTP: twists cancel interference',P.gy,{c:'sm'})));
+
+// 12 T568 wiring
+add('t568','RJ45 wiring: T568A vs T568B','Straight-through = same standard on both ends (PC to switch). Crossover = A on one end, B on the other (PC to PC).',
+(()=>{const col={wo:['#f97316',1],o:['#f97316',0],wg:['#22c55e',1],g:['#22c55e',0],b:['#3b82f6',0],wb:['#3b82f6',1],wbr:['#92400e',1],br:['#92400e',0]};
+ const sw=(x,y,k)=>{const [c,s]=col[k];return `<rect x="${x}" y="${y}" width="58" height="62" rx="5" fill="${s?'#f8fafc':c}"/>`+(s?[8,26,44].map(d=>`<rect x="${x}" y="${y+d}" width="58" height="10" fill="${c}"/>`).join(''):'');};
+ const row=(y,name,seq)=>tx(10,y+32,name,{a:'start',c:'b'})+seq.map((k,i)=>sw(80+i*66,y,k)+tx(109+i*66,y+80,String(i+1),{c:'sm'})).join('');
+ return S(280,row(10,'T568B',['wo','o','wg','b','wb','g','wbr','br'])+row(125,'T568A',['wg','g','wo','b','wb','o','wbr','br'])+tx(320,265,'Striped = white/colour pair. Pins 1,2 transmit, 3,6 receive (10/100). Gigabit uses all 8.',{c:'sm',f:P.am}));})());
+
+// 13 Network devices
+add('netdev','Hub vs Switch vs Router','Hub repeats to EVERYONE. Switch sends only to the right MAC. Router connects DIFFERENT networks using IPs.',
+S(250,(()=>{const dev=(x,y,l)=>`<circle cx="${x}" cy="${y}" r="16" fill="${P.gy}"/>`+tx(x,y+4,l,{c:'sm'});
+ const col=(cx,name,col,sub,hot)=>tx(cx,20,name,{c:'b'})+bx(cx-45,80,90,36,sub,col,{c:'sm'})+[-70,0,70].map((d,i)=>dev(cx+d,175,'PC'+(i+1))).join('')+dev(cx,45,'PC0')+ar(cx,62,cx,78)+
+  [-70,0,70].map((d,i)=>ar(cx+d*0.35,118,cx+d*0.95,156,hot.includes(i)?P.gr:P.rd,!hot.includes(i))).join('');
+ return col(110,'HUB (Layer 1)',P.am,'Hub',[0,1,2])+col(320,'SWITCH (Layer 2)',P.gr,'Switch',[1])+col(530,'ROUTER (Layer 3)',P.cy,'Router',[2])+
+  tx(110,225,'copies to all ports',{c:'sm'})+tx(320,225,'uses MAC table',{c:'sm'})+tx(530,225,'IP routing, NAT, gateway',{c:'sm'});})()));
+
+// 14 SOHO network
+add('soho','Typical SOHO network','Router does DHCP + NAT + firewall. Harden it: new admin password, WPA3, firmware updates, disable WPS/UPnP, no remote admin.',
+S(240,[bx(10,80,80,50,'Internet\n(ISP)',P.gy),bx(125,80,80,50,'Modem',P.am),bx(240,70,110,70,'Router\nDHCP + NAT\nFirewall',P.bl),bx(385,45,90,40,'Switch (wired)',P.gr,{c:'sm'}),bx(385,125,90,40,'Access point\n(Wi-Fi)',P.gr,{c:'sm'}),
+ ar(90,105,123,105),ar(205,105,238,105),ar(350,95,383,70),ar(350,115,383,145),
+ bx(510,25,100,34,'Desktop PC',P.gy,{c:'sm'}),bx(510,70,100,34,'Printer / NAS',P.gy,{c:'sm'}),bx(510,115,100,34,'Laptop',P.gy,{c:'sm'}),bx(510,160,100,34,'Phone',P.gy,{c:'sm'}),
+ ar(475,60,508,45),ar(475,72,508,85),ar(475,145,508,132),ar(475,155,508,175),
+ tx(10,225,'Port forwarding opens one port to one inside device. DMZ exposes a device completely (risky).',{a:'start',c:'sm',f:P.am})].join('')));
+
+// 15 RAID
+add('raid','RAID levels','RAID is NOT a backup. Mirroring protects against a drive failure only.',
+S(310,(()=>{const drv=(x,y,l,c=P.bl)=>bx(x,y,56,70,l,c,{c:'sm',r:6});
+ const blk=(x,t,mk)=>tx(x,20,t,{c:'b'})+mk;
+ return [
+ tx(80,20,'RAID 0 (stripe)',{c:'b'})+drv(20,35,'A1\nA3',P.am)+drv(90,35,'A2\nA4',P.am)+tx(80,125,'Fast, NO redundancy\nmin 2 drives',{c:'sm',f:P.rd}),
+ tx(240,20,'RAID 1 (mirror)',{c:'b'})+drv(180,35,'A\nB',P.gr)+drv(250,35,'A\nB',P.gr)+tx(240,125,'Copy on each drive\n1 drive can fail',{c:'sm',f:P.gr}),
+ tx(420,20,'RAID 5 (parity)',{c:'b'})+drv(350,35,'A1\nB1\nP',P.bl)+drv(412,35,'A2\nP\nC1',P.bl)+drv(474,35,'P\nB2\nC2',P.bl)+tx(420,125,'min 3 drives, 1 can fail\nstripe + distributed parity',{c:'sm',f:P.bl}),
+ tx(320,170,'RAID 10 (1+0) = mirrors that are striped',{c:'b'})+drv(150,185,'A1',P.pu)+drv(212,185,'A1',P.pu)+drv(310,185,'A2',P.pu)+drv(372,185,'A2',P.pu)+
+ tx(212,285,'mirror pair',{c:'sm'})+tx(372,285,'mirror pair',{c:'sm'})+tx(560,230,'min 4 drives\nfast + safe\n(costs 50% space)',{c:'sm',f:P.pu})].join('');})()));
+
+// 16 RAM
+add('ram','RAM: DIMM, SO-DIMM and notches','The notch position stops you inserting the wrong generation. DDR4 and DDR5 are both 288-pin but NOT interchangeable.',
+S(290,(()=>{const st=(y,l,sub,n,w=520)=>bx(10,y,w,36,'',P.gy)+`<rect x="${10+n}" y="${y+20}" width="8" height="16" fill="#0b1020"/>`+Array.from({length:22},(_,i)=>`<rect x="${20+i*23}" y="${y+30}" width="12" height="6" fill="${P.am}"/>`).join('')+tx(20,y+14,l,{a:'start',c:'b'})+tx(w+20,y+22,sub,{a:'start',c:'sm'});
+ return st(10,'DDR3 DIMM','240 pin',225)+st(60,'DDR4 DIMM','288 pin',255)+st(110,'DDR5 DIMM','288 pin',200)+
+ st(175,'SO-DIMM (laptop) - half length','',140,260)+tx(300,200,'DDR4 260-pin / DDR5 262-pin',{a:'start',c:'sm'})+
+ tx(10,245,'ECC = detects/corrects errors (servers).  Dual channel = matched pairs in matching slots = faster.',{a:'start',c:'sm',f:P.gr})+tx(10,268,'Mixed speeds? RAM runs at the slowest module.',{a:'start',c:'sm',f:P.am});})()));
+
+// 17 Storage speed
+add('storage','Storage types & speed','Bars are approximate sequential speeds. M.2 can be SATA or NVMe - check the key and the spec.',
+S(250,[['HDD 7200 rpm','~150 MB/s',10,P.am],['SATA SSD (2.5")','~550 MB/s',42,P.cy],['NVMe PCIe 3.0 (M.2)','~3,500 MB/s',140,P.bl],['NVMe PCIe 4.0','~7,000 MB/s',238,P.pu],['NVMe PCIe 5.0','~12,000 MB/s',308,P.gr]].map((r,i)=>tx(10,28+i*40,r[0],{a:'start',c:'b'})+bx(190,12+i*40,r[2]+10,30,'',r[3],{r:5})+tx(205+r[2],32+i*40,r[1],{a:'start',c:'sm'})).join('')+tx(10,228,'HDD = spinning platters (cheap, slow, noisy). SSD = flash (no moving parts).',{a:'start',c:'sm',f:P.am})));
+
+// 18 Video connectors
+add('video','Display connectors','VGA is analog (video only). DVI, HDMI and DisplayPort are digital. HDMI and DP carry audio too.',
+S(230,(()=>{const it=(x,name,sub,shape)=>shape+tx(x+55,125,name,{c:'b'})+tx(x+55,145,sub,{c:'sm',lh:14});
+ return it(5,'VGA','analog, blue,\n15 pins, video only',`<path d="M20 30 H90 L100 45 L100 95 H10 L10 45 Z" transform="translate(5,0)" fill="${P.bl}"/>`+Array.from({length:15},(_,i)=>`<circle cx="${22+(i%5)*13}" cy="${(i<5?50:i<10?64:78)}" r="3" fill="#0b1020"/>`).join(''))+
+ it(125,'DVI','digital (-D) / analog (-I)\nwhite, many pins',`<rect x="135" y="40" width="90" height="46" rx="4" fill="#e2e8f0"/>`+Array.from({length:12},(_,i)=>`<circle cx="${148+(i%6)*13}" cy="${55+Math.floor(i/6)*18}" r="3" fill="#475569"/>`).join(''))+
+ it(245,'HDMI','digital video + audio\nTVs, monitors',`<path d="M255 40 H335 V65 L322 85 H268 L255 65 Z" fill="${P.gy}" stroke="#94a3b8" stroke-width="2"/>`)+
+ it(365,'DisplayPort','digital + audio\n1 angled corner, latch',`<path d="M375 40 H455 V85 H385 L375 72 Z" fill="${P.gy}" stroke="#94a3b8" stroke-width="2"/>`)+
+ it(485,'USB-C / Thunderbolt','reversible oval\ncan carry video (Alt Mode)',`<rect x="500" y="50" width="76" height="28" rx="14" fill="${P.gy}" stroke="#94a3b8" stroke-width="2"/>`)+
+ tx(10,200,'Adapters: DP -> HDMI works; analog VGA needs an active converter from digital. Mini-DP, micro-HDMI also exist.',{a:'start',c:'sm',f:P.am});})()));
+
+// 19 USB
+add('usb','USB generations & connectors','Blue port = USB 3.x (usually). USB-C is only a shape - speed depends on the standard behind it.',
+S(260,[['USB 2.0','480 Mbps',20,P.gy],['USB 3.0 / 3.2 Gen1','5 Gbps',70,P.bl],['USB 3.1 / 3.2 Gen2','10 Gbps',130,P.cy],['USB 3.2 Gen2x2','20 Gbps',210,P.pu],['USB4 / Thunderbolt 3-4','40 Gbps',380,P.gr]].map((r,i)=>tx(10,28+i*38,r[0],{a:'start',c:'b'})+bx(200,12+i*38,r[2]+10,28,'',r[3],{r:5})+tx(215+r[2],31+i*38,r[1],{a:'start',c:'sm'})).join('')+tx(10,215,'Shapes: Type-A (flat, host), Type-B (printers), Mini/Micro-B (older phones), Type-C (reversible), Lightning (Apple only)',{a:'start',c:'sm',f:P.am})+tx(10,238,'Power: USB 2.0 = 2.5 W (5V/0.5A), USB 3.0 = 4.5 W, USB-C PD up to 100 W+ (240 W)',{a:'start',c:'sm'})));
+
+// 20 PSU
+add('psu','Power supply connectors','Voltages: +3.3 V orange, +5 V red, +12 V yellow, ground black. PSU wattage must cover CPU + GPU + 20-30% margin.',
+S(290,[bx(240,100,150,90,'PSU\nAC -> DC\n80 PLUS = efficiency',P.am,{lh:18}),
+ bx(10,15,170,44,'Motherboard\n24-pin ATX (20+4)',P.bl,{c:'sm'}),bx(10,95,170,44,'CPU power\n4 / 8-pin (EPS12V)',P.pu,{c:'sm'}),bx(10,175,170,44,'Graphics card\n6 / 8-pin PCIe',P.gr,{c:'sm'}),
+ bx(450,35,170,44,'SATA power (15-pin)\nSSD / HDD / optical',P.cy,{c:'sm'}),bx(450,115,170,44,'Molex 4-pin\nold fans, IDE drives',P.gy,{c:'sm'}),bx(450,195,170,44,'Modular PSU =\ndetachable cables',P.gy,{c:'sm'}),
+ ar(240,125,182,40),ar(240,140,182,118),ar(240,160,182,198),ar(390,120,448,60),ar(390,145,448,137),ar(390,170,448,215),
+ tx(320,265,'Fan on PSU spins but system dead? Check the 24-pin, the CPU 4/8-pin, and the wall switch.',{c:'sm',f:P.am})].join('')));
+
+// 21 Laser printing
+add('laser','Laser printer: the 7 steps','Remember: Please Come Everyday, Don\'t Take Fish Cakes. Processing, Charging, Exposing, Developing, Transferring, Fusing, Cleaning.',
+S(260,(()=>{const st=[['1 Processing','data -> raster image'],['2 Charging','corona wire/roller gives drum a - charge'],['3 Exposing','laser writes the image\non the drum'],['4 Developing','toner sticks to written areas'],['5 Transferring','toner moves onto paper'],['6 Fusing','heat + pressure melts toner (fuser)'],['7 Cleaning','blade/lamp wipes leftover toner']];
+ return st.map((s,i)=>{const x=10+(i%4)*158,y=i<4?15:135;return bx(x,y,148,90,'',[P.bl,P.pu,P.cy,P.gr,P.am,P.rd,P.gy][i])+tx(x+74,y+22,s[0],{c:'b'})+tx(x+74,y+55,s[1].replace(/(.{20,}?) /g,'$1\n'),{c:'sm',lh:14});}).join('')+tx(320,250,'Ghosting / smears: fuser or drum. Streaks: dirty drum/blade. Faded: low toner.',{c:'sm',f:P.am});})()));
+
+// 22 Printer types
+add('printers','Printer types & consumables','Know the consumable for each type - it hints at the fault.',
+S(240,[['Inkjet','ink cartridges\nclogged nozzles\nclean the heads',P.cy],['Laser','toner + drum + fuser\nmaintenance kit (rollers)',P.bl],['Thermal','heat-sensitive paper\n(receipts, labels)',P.am],['Impact (dot-matrix)','ribbon + pins\ncarbon/multipart forms',P.gy],['3D printer','filament (PLA/ABS) or resin\nbed leveling, nozzle clog',P.pu]].map((r,i)=>bx(8+i*126,15,118,150,'',r[2])+tx(67+i*126,45,r[0],{c:'b'})+tx(67+i*126,100,r[1],{c:'sm',lh:16})).join('')+tx(10,200,'Print queue stuck? Restart the Print Spooler service and clear the queue.',{a:'start',c:'sm',f:P.am})));
+
+// 23 Print defects
+add('defects','Print defects: what they mean','Match the picture to the cause.',
+S(250,(()=>{const pg=(x,t,cause,inner)=>`<rect x="${x}" y="10" width="100" height="130" fill="#f1f5f9" rx="3"/>${inner}`+tx(x+50,162,t,{c:'b'})+tx(x+50,190,cause,{c:'sm',lh:14});
+ return pg(14,'Vertical streaks','clogged nozzle (ink)\nor dirty drum (laser)',[30,55,80].map(v=>`<rect x="${14+v}" y="10" width="4" height="130" fill="#111"/>`).join(''))+
+ pg(130,'Ghost image','drum not clearing /\nfuser worn',`<text x="${140}" y="60" font-size="22" fill="#111">TEXT</text><text x="${160}" y="110" font-size="22" fill="#cbd5e1">TEXT</text>`)+
+ pg(250,'Smearing','fuser not bonding toner\n(wipes off with finger)',`<text x="265" y="60" font-size="22" fill="#111">TEXT</text><rect x="265" y="64" width="70" height="8" fill="#94a3b8" opacity=".6"/>`)+
+ pg(370,'Faded / light','low toner or ink,\nbad developing',`<text x="385" y="60" font-size="22" fill="#cbd5e1">TEXT</text><text x="385" y="100" font-size="22" fill="#e2e8f0">TEXT</text>`)+
+ pg(490,'Blank / crumpled','no toner/ink, no charge;\ncrumple = fuser or rollers',`<path d="M500 30 L560 60 L520 90 L580 130" stroke="#94a3b8" fill="none" stroke-width="2"/>`);})()));
+
+// 24 Hypervisors
+add('hyper','Hypervisor types','Type 1 runs on bare metal (servers). Type 2 runs as an app on a host OS (your PC). CPU needs VT-x / AMD-V enabled in BIOS/UEFI.',
+S(270,[tx(160,18,'Type 1 (bare metal)',{c:'b'}),bx(30,30,60,40,'VM 1',P.gr),bx(100,30,60,40,'VM 2',P.gr),bx(170,30,60,40,'VM 3',P.gr),bx(30,80,200,36,'Hypervisor (ESXi, Hyper-V, Xen)',P.pu,{c:'sm'}),bx(30,124,200,36,'Hardware',P.gy),
+ tx(480,18,'Type 2 (hosted)',{c:'b'}),bx(360,30,60,40,'VM 1',P.gr),bx(430,30,60,40,'VM 2',P.gr),bx(500,30,60,40,'App',P.bl),bx(360,80,200,30,'Hypervisor (VirtualBox, VMware WS)',P.pu,{c:'sm'}),bx(360,116,200,30,'Host OS (Windows, Linux)',P.cy,{c:'sm'}),bx(360,152,200,30,'Hardware',P.gy,{c:'sm'}),
+ tx(10,215,'Snapshot = save point to roll back.\nClone = copy of a VM.\nSandbox = isolated test area.\nContainer = lightweight, shares host kernel (Docker).',{a:'start',c:'sm',f:P.am}),
+ tx(10,240,'Each VM needs its own share of RAM, CPU cores and disk - do not over-allocate.',{a:'start',c:'sm'})].join('')));
+
+// 25 Cloud service models
+add('cloudsvc','IaaS vs PaaS vs SaaS','Green = the PROVIDER manages. Blue = YOU manage. Higher up the stack = less work for you.',
+S(300,(()=>{const rows=['Applications','Data','Runtime / middleware','Operating system','Virtualization','Servers & storage','Networking'];const cols=[['On-premises',7],['IaaS',4],['PaaS',2],['SaaS',0]];
+ return cols.map((c,ci)=>tx(160+ci*125+50,20,c[0],{c:'b'})+rows.map((r,ri)=>bx(160+ci*125,30+ri*34,100,30,'',ri<c[1]?P.bl:P.gr,{r:4})).join('')).join('')+rows.map((r,ri)=>tx(10,50+ri*34,r,{a:'start',c:'sm'})).join('')+tx(320,285,'IaaS: AWS EC2, Azure VMs    PaaS: Azure App Service    SaaS: Microsoft 365, Gmail',{c:'sm',f:P.am});})()));
+
+// 26 Cloud deployment models
+add('cloudmodel','Cloud deployment models','Public = shared provider. Private = one organization. Hybrid = both connected. Community = shared by similar organizations.',
+S(240,[['Public','AWS / Azure / Google\nshared, pay-as-you-go',P.cy],['Private','one company only\nmore control, more cost',P.pu],['Hybrid','public + private\ntogether (burst to cloud)',P.gr],['Community','several orgs with\nsame needs (gov, health)',P.am]].map((r,i)=>`<circle cx="${85+i*155}" cy="95" r="70" fill="${r[2]}" fill-opacity=".85"/>`+tx(85+i*155,75,r[0],{c:'b'})+tx(85+i*155,105,r[1],{c:'sm',lh:14})).join('')+tx(10,205,'Cloud traits: rapid elasticity (scale up/down automatically),\nmetered/measured service, resource pooling,\non-demand self-service, high availability.',{a:'start',c:'sm',f:P.am})));
+
+// 27 POST / boot
+add('post','What happens when you press the power button','Find WHERE it stops and you know which part to suspect.',
+S(300,[bx(10,20,110,50,'1 Power on\nPSU sends\nPower Good',P.am,{c:'sm'}),bx(150,20,110,50,'2 POST\nBIOS/UEFI tests\nCPU, RAM, GPU',P.pu,{c:'sm'}),bx(290,20,110,50,'3 Firmware\nfinds boot device\n(boot order)',P.cy,{c:'sm'}),bx(430,20,100,50,'4 Boot\nloader',P.bl,{c:'sm'}),bx(555,20,75,50,'5 OS\nloads',P.gr,{c:'sm'}),
+ ar(120,45,148,45),ar(260,45,288,45),ar(400,45,428,45),ar(530,45,553,45),
+ bx(10,120,180,60,'Nothing at all:\nwall power, PSU, power button,\nmotherboard',P.rd,{c:'sm'}),bx(205,120,200,60,'Beeps / no display:\nreseat RAM, GPU, check CPU,\nmonitor cable',P.rd,{c:'sm'}),bx(420,120,210,60,'"No boot device" / OS error:\nboot order, drive, cables,\nbootloader',P.rd,{c:'sm'}),
+ ar(65,72,100,118,P.rd,1),ar(205,72,300,118,P.rd,1),ar(345,72,500,118,P.rd,1),
+ tx(10,215,'CMOS battery (CR2032) dead = clock/BIOS settings reset. Replace it.',{a:'start',c:'sm',f:P.am}),tx(10,238,'Secure Boot + TPM are UEFI features. Legacy BIOS = MBR; UEFI = GPT.',{a:'start',c:'sm'}),tx(10,261,'Fan spins but no video? Reseat RAM first - cheapest fix.',{a:'start',c:'sm'})].join('')));
+
+// 28 LCD vs OLED
+add('display','LCD vs OLED','LCD needs a backlight (a failed backlight/inverter = very dim image you can still see with a flashlight). OLED pixels make their own light.',
+S(270,[tx(160,18,'LCD (IPS / TN / VA)',{c:'b'}),...[['Glass / digitizer (touch)',P.gy],['Color filter',P.cy],['Liquid crystal layer + polarizers',P.pu],['Backlight (LED)',P.am]].map((l,i)=>bx(40,30+i*46,240,38,l[0],l[1],{c:'sm'})),
+ tx(480,18,'OLED',{c:'b'}),...[['Glass / digitizer (touch)',P.gy],['Organic LED pixels (self-lit)',P.gr],['Thin-film transistors',P.pu]].map((l,i)=>bx(360,30+i*46,240,38,l[0],l[1],{c:'sm'})),
+ tx(480,185,'Perfect black, thin, flexible - risk: burn-in',{c:'sm',f:P.gr}),
+ tx(10,232,'Digitizer = touch layer. Cracked glass but image fine -> replace digitizer/glass. Dead pixel = usually permanent.',{a:'start',c:'sm',f:P.am})].join('')));
+
+// 29 Wireless range
+add('range','Short-range wireless: how far?','NFC = tap. Bluetooth = room. Wi-Fi = building. Cellular = city.',
+S(280,[[250,'Cellular (km)',P.gy],[190,'Wi-Fi ~30-100 m',P.cy],[120,'Bluetooth ~10 m (Class 2), 100 m (Class 1)',P.pu],[45,'NFC ~4 cm',P.gr]].map((r,i)=>`<circle cx="130" cy="140" r="${r[0]/2+10}" fill="${r[2]}" fill-opacity=".35" stroke="${r[2]}"/>`).join('')+bx(110,128,40,24,'Phone',P.bl,{c:'sm'})+
+ tx(300,60,'NFC ~4 cm: tap-to-pay, badges',{a:'start',f:P.gr})+tx(300,100,'Bluetooth ~10 m: headsets, keyboards, mice',{a:'start',f:P.pu})+tx(300,140,'Wi-Fi ~30-100 m: LAN / internet',{a:'start',f:P.cy})+tx(300,180,'Cellular 4G/5G: carrier towers',{a:'start'})+tx(300,225,'Pairing: discoverable -> search -> select -> PIN -> test',{a:'start',c:'sm',f:P.am})));
+
+// 30 POP3 vs IMAP
+add('mail','Email: POP3 vs IMAP vs SMTP','SMTP SENDS mail. POP3/IMAP RECEIVE it. IMAP keeps everything in sync across devices.',
+S(250,[bx(250,20,140,50,'Mail server',P.gr),bx(10,140,130,50,'Phone',P.bl),bx(250,140,130,50,'Laptop',P.bl),bx(490,140,130,50,'Webmail',P.bl),
+ ar(75,138,250,65,P.cy),ar(315,138,315,72,P.cy),ar(555,138,392,65,P.cy),tx(150,105,'IMAP: all devices see the same mailbox',{c:'sm',f:P.cy,a:'start'}),
+ tx(10,225,'POP3 110 / 995: downloads, often removes from server    IMAP 143 / 993: syncs    SMTP 25 / 587 / 465: sending',{a:'start',c:'sm',f:P.am})].join('')));
+
+// 31 Cooling
+add('cooling','CPU cooling stack','A pea-sized dot of thermal paste fills tiny gaps. Too much, too little, or dried-out paste = overheating and throttling.',
+S(250,[bx(180,150,280,20,'Motherboard socket',P.gy,{c:'sm'}),bx(270,128,100,22,'CPU',P.rd,{c:'sm'}),`<ellipse cx="320" cy="125" rx="22" ry="5" fill="${P.am}"/>`,tx(430,118,'thermal paste',{a:'start',c:'sm',f:P.am}),
+ bx(240,95,160,28,'Heatsink (copper/aluminum)',P.cy,{c:'sm'}),...Array.from({length:8},(_,i)=>bx(240+i*21,60,12,36,'',P.cy,{r:2})),bx(240,28,160,28,'Fan (airflow)',P.gr,{c:'sm'}),
+ ar(320,26,320,10,P.gr),tx(560,60,'Liquid cooling:\npump + radiator\n+ water block',{c:'sm',f:P.cy,lh:16}),tx(10,205,'Symptoms of bad cooling: loud fan, random shutdowns, throttling, high temps in BIOS/HWMonitor.',{a:'start',c:'sm'}),tx(10,228,'Fix: clean dust (compressed air), check fan connector, reapply paste, check case airflow.',{a:'start',c:'sm',f:P.am})].join('')));
+
+// 32 Battery safety
+add('battery','Swollen lithium-ion battery','Never puncture, charge, or keep using it. Fire risk. Take it to e-waste/recycling, not the trash.',
+S(250,[bx(20,60,130,70,'Swollen battery\n(case bulges,\ntrackpad lifts)',P.rd,{c:'sm',lh:16}),
+ ...['Stop using &\nunplug charger','Power off,\ndisconnect AC','Remove battery\ncarefully (no tools\nthat puncture)','Place on non-flammable\nsurface / fire-safe bag','E-waste recycling\n(not the trash)'].map((t,i)=>bx(185+(i%3)*150,i<3?25:125,138,80,t,[P.am,P.am,P.cy,P.gr,P.gr][i],{c:'sm',lh:15})),
+ ar(150,95,183,65),ar(323,65,335,65),ar(473,65,500,65),tx(10,235,'Replace with the correct OEM battery. Li-ion does not have "memory effect"; heat is its enemy.',{a:'start',c:'sm',f:P.am})].join('')));
+
+// 33 Form factors
+add('forms','Motherboard form factors','Bigger board = more slots. Case must support the board size.',
+S(250,[[305,244,'ATX',P.bl],[244,244,'micro-ATX',P.cy],[170,170,'mini-ITX',P.gr]].map((r,i)=>{const s=0.55;const w=r[0]*s,h=r[1]*s,x=[20,230,420][i];return `<rect x="${x}" y="20" width="${w}" height="${h}" rx="6" fill="${r[3]}" fill-opacity=".85"/>`+tx(x+w/2,20+h/2,r[2]+'\n'+r[0]+' x '+r[1]+' mm',{c:'sm',lh:17});}).join('')+tx(10,185,'ATX: up to 7 expansion slots   mATX: 4 slots   ITX: 1 slot (small builds)',{a:'start',c:'sm'})+tx(10,215,'CPU socket must match CPU (LGA = pins on board, PGA = pins on CPU, AM5 = AMD).',{a:'start',c:'sm',f:P.am})));
+
+// 34 PCIe
+add('pcie','PCIe slots','Longer slot = more lanes = more bandwidth. A shorter card fits in a longer slot.',
+S(200,[['x1',60,'Wi-Fi, sound, USB cards'],['x4',110,'NVMe adapters, capture'],['x8',170,'RAID / network cards'],['x16',280,'Graphics card (GPU)']].map((r,i)=>tx(10,30+i*40,r[0],{a:'start',c:'b'})+bx(60,14+i*40,r[1],26,'',[P.gy,P.cy,P.bl,P.gr][i],{r:3})+tx(70+r[1],32+i*40,r[2],{a:'start',c:'sm'})).join('')+tx(10,185,'PCIe 3.0 ~1 GB/s per lane, 4.0 ~2 GB/s, 5.0 ~4 GB/s.',{a:'start',c:'sm',f:P.am})));
+
+// 35 Mobile OS/sync/MDM
+add('mobile','Mobile device management & sync','MDM lets IT enforce passcodes, encryption, remote lock and remote wipe on company phones.',
+S(250,[bx(250,15,140,46,'MDM server\n(policies)',P.pu,{c:'sm'}),bx(20,120,130,50,'Company\nphone',P.bl),bx(255,120,130,50,'Tablet',P.bl),bx(490,120,130,50,'Lost phone',P.rd),
+ ar(300,62,100,118,P.pu),ar(320,62,320,118,P.pu),ar(345,62,545,118,P.rd),tx(500,95,'REMOTE WIPE',{c:'sm',f:P.rd}),
+ tx(10,205,'Passcode / biometrics, full-device encryption, Find My / Android Find, GPS tracking, backup to cloud.',{a:'start',c:'sm'}),tx(10,228,'Airplane mode turns OFF all radios (cellular, Wi-Fi, Bluetooth, GPS can still receive).',{a:'start',c:'sm',f:P.am})].join('')));
+
+// 36 Network commands
+add('cmds','Quick network troubleshooting ladder','Work from near to far: your NIC -> your gateway -> the internet by IP -> the internet by name.',
+S(270,[['1  ping 127.0.0.1','NIC / TCP-IP stack OK?',P.am],['2  ipconfig /all','IP, mask, gateway, DNS correct? (169.254 = DHCP failed)',P.cy],['3  ping gateway','Local network / cable / Wi-Fi OK?',P.bl],['4  ping 8.8.8.8','Internet reachable by IP?',P.pu],['5  ping google.com','Works? Then DNS OK. Fails here only = DNS problem',P.gr],['6  tracert / pathping','Where along the path does it stop?',P.rd]].map((r,i)=>bx(10,8+i*42,190,36,r[0],r[2],{c:'sm'})+tx(215,8+i*42+22,r[1],{a:'start',c:'sm'})).join('')));
+
+// 37 Cable testers
+add('tools','Cable & network tools','Right tool for the job: test, make, find, or loop back.',
+S(240,[['Cable tester','Checks continuity, shorts,\nopens, miswires',P.gr],['Crimper','Attaches RJ45 plug\nto cable end',P.am],['Punch-down tool','Terminates wires on\npatch panel / keystone',P.cy],['Toner probe','Traces & finds a cable\nin a bundle (tone gen.)',P.pu],['Loopback plug','Tests a NIC / port\nby echoing signal back',P.bl],['Wi-Fi analyzer','Shows channels, signal\nstrength, interference',P.pk]].map((r,i)=>bx(10+(i%3)*210,15+Math.floor(i/3)*110,196,95,'',r[2])+tx(108+(i%3)*210,45+Math.floor(i/3)*110,r[0],{c:'b'})+tx(108+(i%3)*210,78+Math.floor(i/3)*110,r[1],{c:'sm',lh:15})).join('')));
+
+// 38 Laptop internals / mobile hardware swap
+add('laptop','Laptop upgrade & repair basics','Document screws, disconnect power + battery, use ESD protection, replace like-for-like.',
+S(260,[bx(10,15,200,60,'RAM: SO-DIMM\n(1-2 slots, clips)',P.cy,{c:'sm'}),bx(230,15,200,60,'Storage: 2.5" SATA\nor M.2 (NVMe/SATA)',P.bl,{c:'sm'}),bx(450,15,180,60,'Wi-Fi card: M.2 / mini-PCIe\n(antenna cables!)',P.pu,{c:'sm'}),
+ bx(10,95,200,60,'Display: LCD cable\ninverter (old CCFL)',P.am,{c:'sm'}),bx(230,95,200,60,'CMOS battery\nCR2032 on motherboard',P.gr,{c:'sm'}),bx(450,95,180,60,'Keyboard: ribbon cable\n(often soldered/riveted)',P.gy,{c:'sm'}),
+ tx(10,190,'Order: 1) power off, unplug, remove battery  2) ground yourself (ESD strap)  3) keep screws mapped  4) swap part',{a:'start',c:'sm'}),tx(10,213,'Many modern laptops have soldered RAM/CPU: not upgradeable.',{a:'start',c:'sm',f:P.am})].join('')));
+
+// ===== STEP 1 ADDITIONAL DIAGRAMS =====
+add('nat','NAT: many devices, one public IP','Private addresses are translated to the router public address on the way out.',S(260,
+ bx(40,70,160,60,'Laptop 192.168.1.10',P.bl)+bx(40,150,160,60,'Phone 192.168.1.11',P.bl)+
+ bx(250,95,150,80,'Router (NAT)\n192.168.1.1 / 203.0.113.7',P.am)+
+ bx(470,95,130,80,'Internet\nweb server',P.gr)+
+ ar(200,100,250,125)+ar(200,180,250,150)+ar(400,135,470,135)));
+add('sata','SATA drive: data plus power','A SATA drive needs a data cable to the motherboard and a 15-pin power connector from the PSU.',S(240,
+ bx(40,80,180,90,'SATA drive',P.gy)+
+ bx(380,30,220,60,'Motherboard SATA port (data)',P.bl)+
+ bx(380,150,220,60,'PSU 15-pin SATA power',P.rd)+
+ ln(220,110,380,60,'#64748b',3)+ln(220,140,380,180,'#64748b',3)));
+add('m2','M.2 2280 SSD size code','The first two digits are the width (22 mm) and the last two are the length (80 mm).',S(200,
+ bx(100,60,440,70,'M.2 2280 SSD',P.pu)+tx(320,165,'Width 22 mm  |  Length 80 mm')));
+add('ups','UPS types','Online UPS runs the load from its battery all the time. Standby UPS switches to battery only when power fails.',S(260,
+ bx(40,40,560,80,'Online (double conversion): load always runs through battery-backed inverter',P.gr)+
+ bx(40,150,560,80,'Standby (offline): switches to battery when mains fails',P.am)));
+add('boot','Boot order','The firmware boots from the first device in its list that has a valid boot loader.',S(230,
+ bx(60,50,200,60,'1. SATA SSD (Windows)',P.gr)+bx(60,130,200,60,'2. USB stick',P.gy)+
+ bx(330,80,250,70,'OS drive not first: PC boots the wrong device',P.rd)+ar(260,80,330,105)));
+
+// ===== Question bank (original questions aligned to the public CompTIA A+ 220-1201 objectives) =====
+// Domains: 1 Mobile Devices, 2 Networking, 3 Hardware, 4 Virtualization & Cloud, 5 Hardware & Network Troubleshooting
+const DOMAINS={1:{n:'Mobile Devices',w:12,c:'#3b82f6'},2:{n:'Networking',w:21,c:'#06b6d4'},3:{n:'Hardware',w:22,c:'#f59e0b'},4:{n:'Virtualization & Cloud',w:10,c:'#8b5cf6'},5:{n:'Troubleshooting',w:25,c:'#ef4444'}};
+const POOL=[],TICKETS=[];
+let _id=0;
+// First option = correct (shuffled when shown)
+const Q=(d,q,o,e,g)=>POOL.push({id:++_id,d,t:'mc',q,o,e,g});
+const M=(d,q,right,wrong,e,g)=>POOL.push({id:++_id,d,t:'multi',q:q,right,wrong,e,g});
+const O=(d,q,steps,e,g)=>POOL.push({id:++_id,d,t:'order',q,steps,e,g});
+const X=(d,q,pairs,e,g)=>POOL.push({id:++_id,d,t:'match',q,pairs,e,g});
+const T=(title,pri,user,story,d,g,stages)=>TICKETS.push({id:TICKETS.length+1,title,pri,user,story,d,g,stages});
+
+// ---------- DOMAIN 1: MOBILE DEVICES ----------
+Q(1,"Which connector is reversible and can carry data, power AND video on modern phones, tablets and laptops?",["USB Type-C","Micro-USB","USB Type-B","Mini-USB"],"USB-C is symmetrical (plug it in either way) and supports data, charging (USB Power Delivery) and video through Alt Mode.","usb");
+Q(1,"Which connector was used by Apple iPhones before USB-C and is proprietary to Apple?",["Lightning","Micro-USB","Thunderbolt 2","Mini-DisplayPort"],"Lightning is Apple-only. Micro-USB was common on older Android phones.","usb");
+Q(1,"Which display technology lights each pixel individually and needs NO separate backlight?",["OLED","IPS LCD","TN LCD","VA LCD"],"OLED pixels emit their own light, so blacks are perfectly black. LCD types (IPS/TN/VA) all need a backlight.","display");
+Q(1,"On a laptop, the picture is extremely dim but you can see it faintly when shining a flashlight on the screen. What has most likely failed?",["Backlight / inverter","Graphics card (GPU)","LCD digitizer layer","CMOS battery"],"A faint image visible under a flashlight means the LCD is working but the backlight (or inverter on older CCFL panels) is not.","display");
+Q(1,"A phone screen is cracked. The image still displays perfectly but it does not respond to touch. Which part must be replaced?",["Digitizer","LCD display panel","Phone battery","Front-facing camera module"],"The digitizer is the touch-sensing layer that converts finger touches into signals. The display and digitizer are often one assembly.","display");
+Q(1,"Which sensor tells a tablet which way it is being held so the screen can auto-rotate?",["Accelerometer / gyroscope","Proximity sensor","GPS receiver","Ambient light sensor"],"Accelerometers and gyroscopes sense motion and orientation. Auto-rotate not working? Check that rotation lock is off, then calibrate.",null);
+Q(1,"Which wireless technology is used for tap-to-pay and has a range of only a few centimeters?",["NFC","Bluetooth","Wi-Fi","Cellular"],"NFC works at about 4 cm (a tap). Bluetooth is about 10 m, Wi-Fi tens of meters.","range");
+Q(1,"What is the typical maximum range of a Class 2 Bluetooth device?",["About 10 meters (33 ft)","About 4 cm","About 100 meters","About 1 km"],"Class 2 = ~10 m (most phones and headsets). Class 1 reaches ~100 m.","range");
+O(1,"Put the steps to pair a Bluetooth headset with a phone in the correct order.",["Turn on Bluetooth on the phone","Put the headset in pairing (discoverable) mode","Scan and select the headset from the device list","Enter or confirm the PIN / passkey if asked","Test the connection by playing audio"],"Enable radio -> make the accessory discoverable -> find it -> authenticate -> test.","range");
+Q(1,"A user wants to share their phone's cellular data connection with a laptop. What is this feature called?",["Mobile hotspot (tethering)","Wi-Fi calling relay","Bluetooth file sharing","VPN split tunneling"],"A hotspot (Wi-Fi tethering) or USB/Bluetooth tethering shares the phone's cellular connection. It drains battery quickly.",null);
+Q(1,"A user wants their email, sent items and folders to look identical on their phone, laptop and webmail. Which incoming mail protocol should be configured?",["IMAP","POP3","SMTP","LDAP"],"IMAP keeps mail on the server and syncs all devices. POP3 usually downloads and removes mail from the server. SMTP only sends.","mail");
+Q(1,"Which port is normally used by email clients to SUBMIT outgoing mail securely (STARTTLS)?",["587","110","143","993"],"SMTP submission = 587 (or 465 with implicit TLS). 110 = POP3, 143 = IMAP.","mail");
+Q(1,"Which memory form factor is used in most laptops?",["SO-DIMM","DIMM","RIMM","SIMM"],"SO-DIMM = Small Outline DIMM, about half the length of a desktop DIMM.","ram");
+Q(1,"Which expansion form factor is commonly used for a replaceable laptop Wi-Fi card or SSD?",["M.2","PCIe x16","SATA data connector","USB 3.0 Type-A"],"M.2 cards are small and plug straight into the motherboard (Wi-Fi, SATA or NVMe SSDs). Remember to reconnect the antenna cables.","laptop");
+Q(1,"Which solution lets IT enforce passcodes, encryption and remote wipe on employees' phones?",["Mobile Device Management (MDM)","Network Access Control (NAC)","Virtual Desktop Infrastructure (VDI)","Content-filtering proxy"],"MDM pushes policies to phones and tablets and can lock or wipe a lost device.","mobile");
+Q(1,"What does enabling Airplane mode do?",["Disables cellular, Wi-Fi and Bluetooth radios","Disables only the cellular radio","Enables battery saver and slows the CPU","Locks the screen and requires biometrics"],"Airplane mode turns off the transmitters. Wi-Fi/Bluetooth can often be switched back on individually.","mobile");
+Q(1,"Which device lets a laptop use a full-size monitor, keyboard, Ethernet and charger through ONE connection?",["Docking station","KVM switch","Unpowered USB hub","Bluetooth keyboard dongle"],"Docking stations (and port replicators) multiply ports and often provide power over one cable.",null);
+Q(1,"What is an eSIM?",["A rewritable SIM embedded in the device","A removable SIM with extra app storage","A SIM that only works on Wi-Fi","A SIM that stores contacts in the cloud"],"An eSIM is embedded and provisioned over the air - no physical card swap needed.",null);
+Q(1,"Which technology uses satellites to determine a mobile device's location?",["GPS","NFC","Bluetooth beacons","Cell-tower triangulation"],"GPS needs a clear view of the sky. Phones also use Wi-Fi and cell towers to assist.",null);
+X(1,"Match each wireless technology to its best-known use.",[["NFC","Tap-to-pay"],["Bluetooth","Wireless headset"],["Wi-Fi","Local network / internet at home"],["Cellular (LTE/5G)","Voice and data from carrier towers"]],"Think distance: NFC (cm) < Bluetooth (m) < Wi-Fi (tens of m) < cellular (km).","range");
+Q(1,"You notice a laptop's trackpad is lifting and the case is bulging. What should you do?",["Stop using it, unplug it, recycle it safely","Keep using it while watching the temperature","Freeze it first to reduce the swelling","Puncture it to release pressure, then recycle"],"A swollen lithium-ion battery is a fire risk. Never puncture or charge it. Recycle as e-waste.","battery");
+// ---------- DOMAIN 2: NETWORKING ----------
+Q(2,"Which port does HTTPS use?",["443","80","21","25"],"HTTPS = TCP 443 (encrypted web). HTTP = 80.","ports");
+Q(2,"A technician needs to remotely control a Windows desktop with a graphical interface. Which port does RDP use?",["3389","22","5900","445"],"RDP = TCP 3389. SSH = 22 (command line), Telnet = 23.","ports");
+Q(2,"Which protocol/port gives secure command-line access to a Linux server?",["SSH - port 22","Telnet - port 23","FTP - port 21","HTTP - port 80"],"SSH encrypts the session. Telnet sends everything, including passwords, in clear text.","ports");
+Q(2,"Which service uses port 53?",["DNS","DHCP","SMB","LDAP"],"DNS resolves names to IP addresses (UDP and TCP 53).","dns");
+Q(2,"Which ports are used by DHCP?",["UDP 67 and 68","TCP 20 and 21","TCP 110 and 143","UDP 161 and 162"],"The server listens on 67, the client uses 68.","dora");
+Q(2,"Which port is used by SMB for Windows file and printer sharing?",["445","25","389","161"],"SMB = TCP 445.","ports");
+Q(2,"Which protocol is used to manage and monitor network devices such as switches and routers?",["SNMP","SMTP","LDAP","RDP"],"SNMP uses UDP 161 (queries) and 162 (traps).","ports");
+Q(2,"Which protocol is used to query a directory service such as Active Directory?",["LDAP - port 389","SNMP - port 161","POP3 - port 110","TFTP - port 69"],"LDAP (389, or 636 for LDAPS) looks up users and resources in a directory.","ports");
+Q(2,"Which protocol is best for live video calls where speed matters more than perfect delivery?",["UDP","TCP","HTTP","TLS"],"UDP has no handshake and no retransmission - lower delay. TCP is reliable but slower.","tcpudp");
+Q(2,"What are the three steps of a TCP handshake?",["SYN, SYN-ACK, ACK","DISCOVER, OFFER, ACK","SYN, ACK, FIN","ACK, SYN, SYN-ACK"],"Client SYN -> Server SYN-ACK -> Client ACK = connection established.","tcpudp");
+O(2,"Put the DHCP lease process in the correct order.",["Discover","Offer","Request","Acknowledge"],"D-O-R-A. The client broadcasts Discover; the server offers an address; the client requests it; the server acknowledges.","dora");
+Q(2,"Which DNS record maps a hostname to an IPv6 address?",["AAAA","A","MX","CNAME"],"A = IPv4, AAAA = IPv6, MX = mail server, CNAME = alias.","dns");
+Q(2,"Which DNS record identifies the mail server for a domain?",["MX","TXT","PTR","CNAME"],"MX = Mail Exchanger. TXT often holds SPF/DKIM text.","dns");
+Q(2,"A PC shows the IP address 169.254.12.7. What does this indicate?",["It self-assigned an address (no DHCP)","It uses a static public IP from the ISP","It connected through a VPN tunnel","It got an IPv6 link-local address"],"169.254.0.0/16 is APIPA (link-local). No DHCP = no internet. Check cable, switch, DHCP server.","ip");
+Q(2,"Which of these is a private IPv4 address?",["172.20.5.9","172.32.0.1","192.169.1.1","11.0.0.5"],"Private ranges: 10/8, 172.16.0.0-172.31.255.255, 192.168/16. 172.32 and 192.169 are public.","ip");
+Q(2,"What is the purpose of the loopback address 127.0.0.1?",["Test the local TCP/IP stack","Verify connectivity to the default gateway","Check the DNS server response time","Test the link to the ISP modem"],"Pinging 127.0.0.1 tests your own network software (not the cable). IPv6 loopback is ::1.","ip");
+Q(2,"What subnet mask matches a /24 network?",["255.255.255.0","255.255.0.0","255.0.0.0","255.255.255.128"],"/24 = 24 one-bits = 255.255.255.0 (254 usable hosts).","subnet");
+Q(2,"What does the default gateway do?",["Sends traffic to other networks (usually the router)","Assigns IP addresses to clients automatically","Translates hostnames into IP addresses","Filters traffic between VLANs on the switch"],"If the destination is outside your subnet, the PC sends the packet to the gateway.","subnet");
+Q(2,"How many bits long is an IPv6 address?",["128","32","64","48"],"IPv6 = 128 bits written in hexadecimal. IPv4 = 32 bits. A MAC address = 48 bits.","ip");
+Q(2,"An IPv6 address starting with fe80:: is which type?",["Link-local","Global unicast","Loopback","Multicast"],"fe80::/10 is automatically configured link-local. It never leaves the local network.","ip");
+Q(2,"Which wireless standard operates ONLY in the 5 GHz band?",["802.11ac (Wi-Fi 5)","802.11n","802.11g","802.11b"],"802.11ac = 5 GHz only. 802.11n works on 2.4 and 5 GHz; b/g are 2.4 GHz only.","wifi");
+Q(2,"Which is the newest Wi-Fi marketing name for 802.11ax?",["Wi-Fi 6","Wi-Fi 4","Wi-Fi 5","Wi-Fi 3"],"Wi-Fi 4 = n, Wi-Fi 5 = ac, Wi-Fi 6 = ax (6E adds the 6 GHz band).","wifi");
+Q(2,"Which three 2.4 GHz channels do NOT overlap?",["1, 6 and 11","1, 2 and 3","3, 5 and 7","2, 4 and 6"],"Channels are 5 MHz apart but 20 MHz wide, so only 1, 6, 11 are clear of each other.","wifirange");
+Q(2,"Which is the most secure Wi-Fi encryption standard listed?",["WPA3","WPA2","WPA","WEP"],"WPA3 > WPA2 (AES) > WPA > WEP (broken).","wifirange");
+Q(2,"Which setting on a SOHO router should be disabled because its PIN method is easily brute-forced?",["WPS","MAC filtering","Guest network","WPA2 encryption"],"Disable WPS. Also change default admin credentials, update firmware, and use WPA3/WPA2.","soho");
+Q(2,"Which cable supports 10 Gbps for the full 100 meters?",["Cat6a","Cat5e","Cat5","Cat3"],"Cat6a = 10 Gbps / 100 m. Cat6 manages 10 Gbps only to ~55 m. Cat5e = 1 Gbps.","cables");
+Q(2,"What is the maximum length of an Ethernet copper segment?",["100 meters (328 ft)","55 meters (180 ft)","150 meters (492 ft)","200 meters (656 ft)"],"Beyond 100 m use a switch/repeater or fiber.","cables");
+Q(2,"Which cable type is best for connecting two buildings several kilometers apart?",["Single-mode fiber","Cat6a","Coaxial RG-6","Multimode fiber"],"Single-mode fiber with a laser reaches kilometers. Multimode is for shorter runs.","cables");
+Q(2,"A device forwards frames only to the port where the destination MAC address lives. What is it?",["Switch","Hub","Repeater","Media converter"],"Switches learn MAC addresses (Layer 2). Hubs blindly copy data to every port.","netdev");
+Q(2,"Which device connects different networks and makes decisions using IP addresses?",["Router","Switch","Hub","Patch panel"],"Routers work at Layer 3 and also commonly provide NAT, DHCP and firewall features.","netdev");
+Q(2,"Which technology delivers power AND data over the same Ethernet cable to devices like IP cameras and access points?",["PoE (Power over Ethernet)","Powerline networking","USB Power Delivery","Wake-on-LAN"],"PoE (802.3af/at/bt) removes the need for a nearby power outlet.",null);
+Q(2,"What does NAT do on a home router?",["Lets many private devices share one public IP address","Assigns IP addresses to devices automatically","Converts domain names into IP addresses","Blocks inbound traffic from unknown sources"],"Network Address Translation maps private addresses to the single public address from the ISP.","soho");
+Q(2,"An admin wants outside users to reach a web server on the internal network through the router. Which feature maps the external port to the internal server?",["Port forwarding","DHCP reservation","Dynamic DNS","MAC filtering"],"Port forwarding sends inbound traffic on a chosen port to one internal IP. A DMZ exposes a whole host.","soho");
+Q(2,"Which technology logically separates one physical switch into several isolated networks?",["VLAN","Port mirroring","Link aggregation","Spanning tree"],"VLANs segment broadcast domains (e.g. staff, guest, cameras) on the same hardware.",null);
+Q(2,"Which tool attaches an RJ45 connector to the end of a cable?",["Crimper","Punch-down tool","Toner probe","Loopback plug"],"Crimper = RJ45 plugs. Punch-down = patch panels/keystone jacks.","tools");
+X(2,"Match each network tool to its job.",[["Cable tester","Checks for opens, shorts and miswires"],["Crimper","Attaches RJ45 connectors"],["Punch-down tool","Terminates wires on a patch panel"],["Toner probe","Finds a cable inside a bundle"]],"Tester = test, crimper = plug, punch-down = panel, toner probe = trace.","tools");
+X(2,"Match each port number to its protocol.",[["22","SSH"],["53","DNS"],["443","HTTPS"],["3389","RDP"]],"Memorize the ports diagram: it appears again and again on the exam.","ports");
+Q(2,"Which network type best describes devices within one person's reach, such as a phone linked to a smartwatch by Bluetooth?",["PAN","LAN","MAN","WAN"],"PAN = personal, LAN = local (building), MAN = metropolitan, WAN = wide (cities/countries).","range");
+Q(2,"Which cable type is required to connect two PCs directly with older NICs that lack auto-MDIX?",["Crossover cable","Straight-through cable","Rollover cable","Coaxial cable"],"Crossover = T568A on one end and T568B on the other. Modern NICs auto-detect.","t568");
+Q(2,"Which feature gives VoIP calls priority over file downloads?",["QoS","NAT","DMZ","Port triggering"],"Quality of Service prioritizes latency-sensitive traffic such as voice and video.",null);
+// ---------- DOMAIN 3: HARDWARE ----------
+Q(3,"Can DDR4 memory be installed in a DDR5 slot?",["No - the notch is in a different position","Yes, but it runs at the slower DDR4 speed","Yes, if the BIOS is updated first","Only if the module is ECC"],"Different generations use different notch positions and voltages, so they are NOT compatible.","ram");
+Q(3,"What does ECC memory do?",["Detects and corrects some memory errors","Increases memory speed by overclocking automatically","Lets modules be swapped while the PC runs","Compresses data to increase usable RAM"],"ECC (Error-Correcting Code) is used in servers and workstations. Needs motherboard + CPU support.","ram");
+Q(3,"Two matching RAM sticks installed in the correct paired slots enable what?",["Dual-channel memory mode","Faster CPU clock speed","Virtual memory expansion","ECC error correction"],"Matched modules in the colour-coded slots double the memory data path.","ram");
+Q(3,"What is the main advantage of an SSD over a hard disk drive?",["No moving parts: faster, quieter, more shock-resistant","Lower cost per gigabyte than hard disk drives","Unlimited write cycles without wear","Works only with SATA connections"],"SSDs use flash memory. HDDs are cheaper per GB but slower and fragile.","storage");
+Q(3,"Which is the fastest of these storage options?",["NVMe M.2 SSD (PCIe)","SATA SSD","7200 rpm HDD","5400 rpm HDD"],"NVMe uses PCIe lanes directly, far faster than SATA (~550 MB/s limit).","storage");
+Q(3,"Which RAID level stripes data across drives for speed but provides NO redundancy?",["RAID 0","RAID 1","RAID 5","RAID 10"],"If one drive in RAID 0 fails, ALL data is lost.","raid");
+Q(3,"Which RAID level mirrors data across two drives?",["RAID 1","RAID 0","RAID 5","RAID 6"],"RAID 1 = identical copies. One drive can fail without data loss.","raid");
+Q(3,"What is the minimum number of drives for RAID 5?",["3","2","4","1"],"RAID 5 stripes with distributed parity and survives ONE drive failure.","raid");
+Q(3,"Which RAID level combines mirroring and striping and needs at least 4 drives?",["RAID 10","RAID 0","RAID 1","RAID 5"],"RAID 10 (1+0): fast and fault tolerant, but only 50% usable capacity.","raid");
+X(3,"Match the RAID level to its description.",[["RAID 0","Striping, no fault tolerance"],["RAID 1","Mirroring"],["RAID 5","Striping with parity (3+ drives)"],["RAID 10","Mirrored pairs that are striped (4+ drives)"]],"RAID improves speed/uptime but is NOT a replacement for backups.","raid");
+Q(3,"What is the purpose of thermal paste between a CPU and heatsink?",["Fills microscopic gaps to transfer heat efficiently","Permanently bonds the heatsink to the CPU","Electrically insulates the CPU from the motherboard","Cools the CPU chemically as it evaporates"],"Paste improves thermal conduction. Use a pea-sized amount; too much or old/dry paste hurts cooling.","cooling");
+Q(3,"A CPU socket has an array of pins on the MOTHERBOARD and flat contact pads on the CPU. What is this called?",["LGA","PGA","BGA","SPGA"],"LGA = Land Grid Array (pins on the board, used by Intel). PGA = pins on the CPU (older AMD).",null);
+Q(3,"What technology lets one physical CPU core handle two threads at once?",["Hyper-Threading / SMT","Multi-core scaling","Turbo Boost","Virtualization extensions (VT-x)"],"Intel calls it Hyper-Threading, AMD calls it SMT.",null);
+Q(3,"Which power connector supplies the main power to an ATX motherboard?",["24-pin ATX","4/8-pin EPS12V","6/8-pin PCIe","SATA power"],"The 24-pin (20+4) feeds the board. The separate 4/8-pin powers the CPU.","psu");
+Q(3,"Which power connector feeds a high-end graphics card?",["6/8-pin PCIe","24-pin ATX","SATA power connector","4/8-pin EPS12V"],"GPUs use 6-pin, 8-pin (or 12VHPWR) PCIe power connectors from the PSU.","psu");
+Q(3,"A power supply with detachable cables is called what?",["Modular","Redundant","Fanless","Rack-mounted"],"Modular PSUs improve airflow and cable management. 80 PLUS refers to efficiency, not wattage.","psu");
+Q(3,"Which expansion slot is normally used for a discrete graphics card?",["PCIe x16","PCIe x1","PCI","M.2 key E"],"x16 = 16 lanes of bandwidth, the longest PCIe slot.","pcie");
+Q(3,"Which motherboard form factor is the smallest of these?",["Mini-ITX","micro-ATX","ATX","E-ATX"],"Mini-ITX is 170 x 170 mm with one expansion slot.","forms");
+Q(3,"Which component keeps BIOS/UEFI settings and the date/time when the PC is unplugged?",["CMOS battery (CR2032)","TPM chip","Power supply standby rail","CPU cache"],"If the clock keeps resetting, replace the coin cell.","post");
+Q(3,"Which UEFI feature prevents unsigned operating system loaders from running at startup?",["Secure Boot","Wake-on-LAN","PXE","Fast Boot"],"Secure Boot protects the boot chain from rootkits. TPM securely stores keys (e.g. for BitLocker).","post");
+Q(3,"What is the maximum speed of USB 3.0 (USB 3.2 Gen 1)?",["5 Gbps","480 Mbps","10 Gbps","40 Gbps"],"USB 2.0 = 480 Mbps, 3.0 = 5 Gbps, 3.1 Gen 2 = 10 Gbps, 3.2 Gen 2x2 = 20 Gbps.","usb");
+Q(3,"Which standard uses the USB-C connector and supports up to 40 Gbps plus video and power?",["Thunderbolt 3/4","eSATA","FireWire","PS/2"],"Thunderbolt 3 and 4 use USB-C and can daisy-chain devices.","usb");
+Q(3,"Which video connector is ANALOG and carries video only (no audio)?",["VGA","HDMI","DisplayPort","DVI-D"],"VGA = blue 15-pin D-sub. HDMI/DisplayPort/DVI-D are digital.","video");
+Q(3,"Which connector carries digital video AND audio and is commonly used on TVs?",["HDMI","VGA","DVI-D","S-Video"],"HDMI is the consumer standard; DisplayPort is similar for PCs.","video");
+X(3,"Match each video connector to its description.",[["VGA","Analog, blue, 15 pins"],["HDMI","Digital video + audio, TVs"],["DisplayPort","Digital, latch, one angled corner"],["USB-C","Reversible, can carry video (Alt Mode)"]],"The shape on the diagram is the quickest way to remember.","video");
+Q(3,"In a laser printer, which component melts toner onto the paper using heat and pressure?",["Fuser","Drum","Transfer roller","Laser scanner"],"The fuser permanently bonds toner to the page. Smearing toner = bad fuser.","laser");
+O(3,"Put the laser printing process in the correct order.",["Processing","Charging","Exposing","Developing","Transferring","Fusing","Cleaning"],"Memory aid: Please Come Everyday, Don't Take Fish Cakes. The laser \"exposes\" (writes) the image on the charged drum.","laser");
+Q(3,"Which type of printer uses heat-sensitive paper and is common for store receipts?",["Thermal","Inkjet","Impact","Laser"],"Thermal printers need no ink. Blank receipt = paper loaded upside down.","printers");
+Q(3,"Which printer is required to print on multipart carbon-copy forms?",["Impact (dot-matrix)","Inkjet","Thermal","Laser"],"Impact printers physically strike the ribbon, creating copies through several layers.","printers");
+Q(3,"A 3D printer prints with PLA. What is PLA?",["A plastic filament","A liquid resin cured by UV light","A cooling fan standard for print heads","A software file format for slicers"],"FDM printers melt filament (PLA, ABS, PETG). SLA printers use liquid resin.","printers");
+Q(3,"Which measure protects components from electrostatic discharge while repairing a PC?",["Wearing an ESD wrist strap","Working on a carpeted floor to cushion parts","Wearing a wool sweater to stay warm","Spraying the components with compressed air first"],"Ground yourself, use anti-static bags, and avoid carpet. Unplug and discharge before opening a PSU - or better, never open it.",null);
+Q(3,"Which device keeps a PC running briefly during a power outage and conditions the power?",["UPS","Surge protector","Power strip","KVM"],"A UPS has a battery. A surge protector only clamps spikes.",null);
+Q(3,"A monitor panel known for wide viewing angles and accurate colors is:",["IPS","TN","VA","CRT"],"IPS = best colors/angles. TN = fastest and cheapest but weaker colors.","display");
+Q(3,"Which device lets one keyboard, monitor and mouse control several computers?",["KVM switch","Docking station","Hub","Access point"],"KVM = Keyboard, Video, Mouse. Common in server racks.",null);
+// ---------- DOMAIN 4: VIRTUALIZATION & CLOUD ----------
+Q(4,"Which hypervisor runs directly on the hardware without a host operating system?",["Type 1 (bare metal)","Type 2 (hosted)","Container engine","Emulator"],"Type 1 examples: VMware ESXi, Hyper-V, Xen. Type 2 examples: VirtualBox, VMware Workstation.","hyper");
+Q(4,"VirtualBox installed on a Windows 11 laptop is an example of:",["A Type 2 hypervisor","A Type 1 hypervisor","A container runtime","A thin client"],"Type 2 hypervisors run as an application on the host OS.","hyper");
+Q(4,"A VM refuses to start with a \"virtualization not enabled\" error on a modern PC. What should you check first?",["Enable VT-x / AMD-V in the BIOS/UEFI","Increase the VM's RAM allocation","Install the guest additions / VM tools","Enable hardware acceleration in the guest OS"],"CPU virtualization extensions (Intel VT-x, AMD-V/SVM) are often off by default.","hyper");
+Q(4,"Before installing risky software, you want a quick way to roll the VM back. What do you use?",["A snapshot","A full clone of the VM","A backup of the host OS","Exporting the VM as an OVA file"],"A snapshot saves the VM state to revert to. A clone is a full copy.","hyper");
+Q(4,"What is a sandbox?",["An isolated test environment","A virtual disk file format","A type of hypervisor","A hardware firewall appliance"],"Sandboxes keep suspicious or untested software away from the real system.","hyper");
+Q(4,"How are containers different from virtual machines?",["They share the host OS kernel, so they are lighter and start faster","They each include a full guest operating system","They require dedicated hardware for each container","They can only run Linux applications"],"Containers (e.g. Docker) package an app and its dependencies, not a whole OS.","hyper");
+Q(4,"A company rents virtual servers, storage and networks and manages the OS itself. Which service model is this?",["IaaS","PaaS","SaaS","DaaS"],"Infrastructure as a Service gives you raw infrastructure. You manage the OS and everything above it.","cloudsvc");
+Q(4,"A developer deploys code to a managed platform without maintaining servers or operating systems. Which model is this?",["PaaS","IaaS","SaaS","On-premises"],"Platform as a Service provides the runtime; you manage apps and data.","cloudsvc");
+Q(4,"Microsoft 365 and Gmail are examples of:",["SaaS","IaaS","PaaS","Hybrid cloud"],"Software as a Service: you just use the finished application, usually in a browser.","cloudsvc");
+X(4,"Match each service model to an example.",[["IaaS","Rent a virtual machine from AWS EC2"],["PaaS","Deploy code to a managed app platform"],["SaaS","Use Google Workspace in a browser"],["DaaS","Streamed virtual desktop (e.g. Windows 365)"]],"More stack managed by the provider = less work for you.","cloudsvc");
+Q(4,"A cloud shared by many unrelated customers and owned by a provider like AWS or Azure is:",["Public cloud","Private cloud","Community cloud","Hybrid cloud"],"Public = multi-tenant provider infrastructure.","cloudmodel");
+Q(4,"A hospital group builds a cloud used only by itself in its own data center. This is a:",["Private cloud","Public cloud","Community cloud","SaaS"],"Private clouds give more control but cost more to run.","cloudmodel");
+Q(4,"A company keeps sensitive data on its private cloud but bursts extra workloads to a public cloud during peak times. This is a:",["Hybrid cloud","Community cloud","Public cloud","Multi-tenant SaaS"],"Hybrid = private + public connected together.","cloudmodel");
+Q(4,"Which cloud characteristic automatically adds or removes resources as demand changes?",["Rapid elasticity","High availability","Measured service","Resource pooling"],"Elasticity scales up and down automatically. Measured service = pay for what you use.","cloudmodel");
+Q(4,"Customers are billed only for the storage and compute they actually use. This cloud trait is:",["Metered (measured) service","Resource pooling","Rapid elasticity","Broad network access"],"Pay-as-you-go billing is a core cloud feature.","cloudmodel");
+Q(4,"What does VDI (Virtual Desktop Infrastructure) provide?",["Desktops hosted on servers that users reach from any device","A hypervisor installed directly on a laptop","Software that clones a PC's hard drive","A virtual switch that connects VMs together"],"Users see a full desktop streamed from the data center - easy to manage and secure.","hyper");
+Q(4,"A user edits a file on their laptop and the same latest version appears on their phone. Which cloud feature is this?",["File synchronization","Cloud high availability","Resource pooling","Rapid elasticity"],"Sync services (OneDrive, Google Drive) keep copies consistent across devices.",null);
+Q(4,"What is a key requirement when you create a client-side VM on a workstation?",["Enough RAM, CPU cores and disk for BOTH the host and the VM","A dedicated second network card for each VM","A separate BIOS chip to host the hypervisor","A TPM chip on the motherboard"],"The VM borrows resources from the host. Over-allocating slows both.","hyper");
+// ---------- DOMAIN 5: HARDWARE & NETWORK TROUBLESHOOTING ----------
+O(5,"Put the CompTIA troubleshooting methodology in the correct order.",["Identify the problem","Establish a theory of probable cause","Test the theory to determine the cause","Establish a plan of action and implement the solution","Verify full system functionality and implement preventive measures","Document findings, actions and outcomes"],"Always start by questioning the user and finish by documenting.","method");
+Q(5,"You are called to a PC that \"does not work\". What is your FIRST step?",["Identify the problem and question the user","Establish a theory of probable cause","Replace the most likely failed part","Reinstall the operating system"],"Ask what changed, get error messages, back up data if needed, and duplicate the problem.","method");
+Q(5,"You tested your theory and it was confirmed. What is next?",["Plan and implement the solution","Document the findings","Establish a new theory","Escalate to a manager"],"Confirmed -> plan and fix. If NOT confirmed, establish a new theory or escalate.","method");
+Q(5,"After you fix the issue, what comes next?",["Verify functionality, add preventive measures","Document findings, actions and outcomes","Test the theory again","Establish a plan of action"],"Test thoroughly (and ask the user to confirm) then prevent a recurrence, THEN document.","method");
+Q(5,"A desktop shows no lights and no fan activity when the power button is pressed. What do you check first?",["Wall outlet, power cable, PSU switch","Reseat the RAM modules","Replace the CMOS battery","Test the hard drive with diagnostics"],"Start simple: confirm power at the outlet, cable, PSU rear switch, then PSU/power button.","post");
+Q(5,"The PC powers on, fans spin, but there is no video. Which cheap fix should you try first?",["Reseat the RAM and GPU, check the cable","Replace the power supply unit","Reinstall the operating system","Flash the BIOS to the latest version"],"Reseating memory/GPU fixes many no-POST issues. Check the monitor input too.","post");
+Q(5,"Where should you look to learn what a series of POST beeps means?",["The motherboard / BIOS manual","The operating system's Event Viewer","The CPU manufacturer's website","The power supply label"],"Beep codes depend on the BIOS vendor, so check the manufacturer documentation.","post");
+Q(5,"A computer's date and time keep resetting to the default after being unplugged. What is the likely fix?",["Replace the CMOS battery","Replace the power supply","Reseat the RAM","Update the BIOS"],"The CR2032 coin cell keeps BIOS settings and the real-time clock.","post");
+Q(5,"A gaming PC randomly shuts down under load, and the fans are very loud. What is most likely?",["Overheating from poor cooling","A failing hard drive","Insufficient RAM capacity","A faulty CMOS battery"],"Check dust, fan operation, paste, airflow, and temps. Throttling then thermal shutdown protects the CPU.","cooling");
+Q(5,"A PC randomly blue-screens and reboots, and errors vary each time. Which test is most suitable?",["Run a memory diagnostic (MemTest86)","Run a CPU stress test","Run a disk check (chkdsk)","Update the display driver"],"Random crashes with different errors often point to bad RAM. Test one stick at a time.",null);
+Q(5,"A hard drive makes repeated clicking noises and the OS becomes extremely slow. What should you do FIRST?",["Back up the data immediately","Run chkdsk to repair bad sectors","Format the drive and reinstall Windows","Replace the drive and restore from backup later"],"Clicking = mechanical failure. Protect the data, then replace the drive.","storage");
+Q(5,"A RAID 5 array shows \"degraded\". What is the correct action?",["Replace the failed drive and rebuild the array","Reboot the server until the status clears","Add another drive and convert to RAID 0","Restore the array from the last backup immediately"],"RAID 5 survives one failure. Replace promptly - a second failure loses everything.","raid");
+Q(5,"A monitor shows \"No Signal\". What do you check first?",["Check the cable and input source","Replace the graphics card","Reinstall the display driver","Update the monitor firmware"],"Verify cables, input selection, and that the PC is actually on and producing video.","video");
+Q(5,"Strange colored lines and distorted shapes appear on a desktop monitor, even in BIOS. Which component is the most likely cause?",["A failing GPU or overheating","A failing RAM module","Outdated monitor firmware","A corrupted display driver"],"Artifacts visible in BIOS point to hardware (GPU/cable), not software.","video");
+Q(5,"A laptop display flickers when the lid angle moves. What is the probable cause?",["A loose or damaged LCD cable","An outdated graphics driver","An incorrect refresh-rate setting","A failing system RAM module"],"Cable flexing at the hinge is a classic cause. Dim image = backlight/inverter.","display");
+Q(5,"A user has no sound from the speakers. What is the quickest first check?",["Check mute, volume and output device","Replace the sound card","Update the system BIOS","Reinstall the audio driver"],"Check the simple things first: volume, mute, cable, correct playback device.",null);
+Q(5,"A laser printer leaves vertical streaks on every page. Which parts are most likely dirty or damaged?",["Drum, blade or toner cartridge","Paper pickup rollers","The duplex unit","Fuser thermistor"],"Repeated marks on every page = drum/roller/cartridge problem.","defects");
+Q(5,"A laser printer produces faint \"ghost\" copies of the previous image on the page. What is the likely cause?",["Worn drum or fuser","Low toner level","Worn pickup rollers","Incorrect print driver"],"Ghosting means the image is not fully cleared or fused.","defects");
+Q(5,"Printed pages come out with toner that smears when touched. Which component needs replacing?",["Fuser","Drum unit","Pickup rollers","Toner cartridge"],"If toner wipes off, the fuser is not heating or pressing correctly.","defects");
+Q(5,"A printer frequently jams or pulls multiple sheets at once. What is the most likely cause?",["Worn pickup rollers or separation pad","Low toner level","Dirty scanner glass","A misconfigured print driver"],"Replace the rollers (maintenance kit) and use correct paper.","printers");
+Q(5,"Print jobs sit in the queue and nothing prints, though the printer is online. What is a good fix?",["Restart the Print Spooler service","Replace the toner cartridge","Replace the fuser assembly","Update the router firmware"],"A stuck job blocks the queue. Cancel it or restart the spooler.",null);
+Q(5,"A thermal receipt printer prints blank receipts. What is the likely cause?",["Paper loaded upside down","Print head is overheating","Wrong printer driver installed","Paper roll is too wide"],"Thermal paper only reacts to heat on the coated side.","printers");
+Q(5,"A user can ping 8.8.8.8 but cannot open any website by name. What is the problem?",["DNS","Incorrect default gateway","Duplicate IP address","Disabled network adapter"],"IP works but name resolution fails. Check DNS settings; try ipconfig /flushdns.","cmds");
+Q(5,"Which tool would you use to test whether a DNS name resolves to an IP address?",["nslookup","tracert","netstat","arp"],"nslookup queries DNS servers directly.","cmds");
+Q(5,"Which command shows the PC's IP, mask, gateway and DNS settings in Windows?",["ipconfig /all","netstat","nslookup","arp -a"],"ipconfig /all displays full adapter configuration including DHCP status.","cmds");
+Q(5,"Which command shows the path packets take and where a connection stops?",["tracert","ping","nslookup","netstat"],"tracert (traceroute on Linux) lists each router hop.","cmds");
+Q(5,"A workstation can reach local servers but not the internet. The IP and mask look correct. Which setting is probably missing or wrong?",["Default gateway","DNS server address","DHCP lease time","MAC address filter"],"Without a correct gateway the PC cannot leave its own network.","subnet");
+Q(5,"Two computers on the same LAN keep losing connection, and Windows reports an IP address conflict. What is the cause?",["Two devices share the same IP","A duplicate MAC address","The DHCP scope is exhausted","A bad network cable"],"Often a static IP inside the DHCP range. Fix by using DHCP reservation or a different static IP.",null);
+Q(5,"A cable tester shows pins 1 and 2 swapped with 3 and 6 on one end. What is the problem?",["Miswired cable (wrong pin order)","A short between two pairs","An open (broken) conductor","A split pair on pins 3 and 6"],"Wire map errors include miswire, open, short, and split pairs.","t568");
+Q(5,"A wireless network works well near the AP but drops intermittently in a far room with many neighboring networks. What should you check?",["Signal strength and channel interference","Router firmware and DHCP lease time","Cable category and connector type","Ethernet duplex and VLAN setup"],"Move/add an AP, change to a clear channel, or use 5 GHz.","wifirange");
+Q(5,"Large file transfers on a wired network are far slower than expected. Which hardware issue could cause this?",["Damaged cable or duplex mismatch","A failing CMOS battery","An outdated BIOS on the PC","A missing default gateway"],"Check the link speed and duplex on the NIC and switch, and replace suspect cables.","cables");
+Q(5,"Voice calls over the network sound choppy and delayed. Which metrics describe this?",["High latency and jitter","Low bandwidth and high throughput","High TTL and low SNR","Duplicate IP and ARP errors"],"Latency = delay, jitter = variation in delay, packet loss = missing data.","tcpudp");
+Q(5,"A smartphone battery drains very quickly and the device is warm. What should you check first?",["Background apps and screen brightness","Replace the SIM card","Reset the network settings","Clear the Bluetooth pairing list"],"Apps running in the background, high brightness and weak signal drain batteries. Check battery health too.","mobile");
+Q(5,"A phone will not charge with a known good cable. What is a likely cause?",["Debris or damage in the port","A corrupted SIM card","A drained Bluetooth module","Outdated carrier settings"],"Lint in the port is common. Clean gently with a non-metal tool or try another charger.","usb");
+Q(5,"A laptop's Wi-Fi suddenly stops working after the user pressed a key combination. What should you check?",["The Fn key wireless toggle","The Wi-Fi driver version","The router's DHCP lease","The saved SSID password"],"Many laptops have an Fn+function key or a physical switch that disables the radio.","laptop");
+Q(5,"A single key on a laptop keyboard stops responding while others work. What is the best first step?",["Clean the key, check the ribbon cable","Replace the entire keyboard assembly","Reinstall the keyboard driver","Run the memory diagnostic"],"Debris or a loose ribbon is common. Replace the keyboard if it persists.","laptop");
+Q(5,"A UPS beeps continuously when a user plugs a laser printer into it. What is the most likely reason?",["The printer overloads the UPS","The UPS battery is overcharged","The printer's fuser is failing","The surge protector inside is shorted"],"Laser printers draw large surge power. Plug them into a surge protector instead.",null);
+X(5,"Match each symptom to its most likely cause.",[["Clock resets after power loss","Dead CMOS battery"],["Vertical streaks on laser prints","Dirty or damaged drum / blade"],["169.254.x.x address","DHCP server unreachable"],["Dim image visible with flashlight","Failed backlight / inverter"]],"Learning these four pairs covers a lot of exam scenarios.","post");
+// ---------- DOMAIN 1: MOBILE DEVICES ----------
+Q(1,"A laptop battery drains in about an hour after a full charge. What is the best FIRST check?",["Run a battery health report and compare design capacity with full charge capacity","Replace the motherboard","Disable the webcam","Reinstall the operating system"],"A battery report (Windows: powercfg /batteryreport) shows wear. Replace hardware only after the data points to the battery.","battery");
+Q(1,"A phone will not charge with a known-good cable and adapter. Which step is most likely to fix it?",["Inspect the charging port for lint and debris, then clean it gently","Replace the touchscreen digitizer","Install a new SIM card","Turn on airplane mode for a day"],"Lint packed into the port blocks the connector. Clean with a plastic or wooden tool, never metal.","ports");
+Q(1,"Which MDM feature lets an administrator erase a lost company phone remotely?",["Remote wipe","Remote desktop","Screen mirroring","Device tethering"],"Remote wipe deletes company data, or the whole device, when a phone is lost or stolen.",null);
+Q(1,"Which screen lock is the WEAKEST choice for a work phone that holds company email?",["Swipe to unlock with no PIN, pattern or biometric","A 4-digit PIN","A 6-digit PIN","Fingerprint plus a PIN backup"],"No lock means anyone who picks up the phone can read the mail. Enforce a PIN or biometric through MDM.",null);
+Q(1,"A phone gets very hot and the battery looks swollen after fast charging. What should the technician advise?",["Stop using and charging it, power it off, and have a qualified service replace the battery","Charge it overnight on the same fast charger","Remove the case and keep using it","Update the apps to reduce heat"],"A swollen lithium-ion battery is a fire and safety risk. Stop using it and get it replaced properly.","battery");
+Q(1,"Which LCD panel type has the best viewing angles and color accuracy, and is common in phones and monitors?",["IPS LCD","TN LCD","VA LCD with 60 Hz only","Passive matrix LCD"],"IPS (in-plane switching) keeps colors stable from wide angles. TN panels are cheap and fast but shift color when viewed from the side.","display");
+Q(1,"Which port standard lets a USB-C laptop send video to an external monitor?",["DisplayPort Alt Mode over USB-C","HDMI ARC","VGA over Ethernet","eSATA"],"USB-C can carry DisplayPort (Alt Mode) or HDMI video through an adapter, using the same connector.","usb");
+Q(1,"A phone has a weak GPS fix indoors. Which technology helps estimate position using nearby Wi-Fi networks and cell towers?",["Assisted GPS (A-GPS) with Wi-Fi and cell positioning","Bluetooth beacon ranging only","NFC polling","Barometric altitude only"],"A-GPS and network positioning use nearby Wi-Fi and cell towers to speed up and improve the location fix.",null);
+Q(1,"Which 3.5 mm plug type carries stereo audio AND a microphone on one connector?",["TRRS (4-conductor)","TS (2-conductor)","TRS (3-conductor)","Optical TOSLINK"],"TRRS adds a fourth conductor for the mic, used by most phone headsets. TS is mono and TRS is stereo only.",null);
+Q(1,"Which cable type carries digital audio as pulses of light?",["Optical (TOSLINK) audio cable","Coaxial RCA audio cable","Stereo 3.5 mm cable","Component video cable"],"Optical audio sends light pulses through fiber. Coaxial carries digital audio as electrical pulses.",null);
+O(1,"Put the steps to replace a phone screen in the correct order.",["Power off the phone and disconnect the battery","Remove the screws and open the display assembly","Disconnect the old display and digitizer cables","Connect and test the new display before sealing it","Reseal the adhesive and reassemble the phone"],"Power off and disconnect the battery first for safety, then open, swap, test and reseal.",null);
+X(1,"Match each mobile connector to where it is typically used.",[["USB-C","Modern Android phones and laptops"],["Lightning","Older iPhones and iPads"],["Micro-USB","Older Android phones"],["Mini-HDMI","Older camcorders and some tablets"]],"Learn each connector by its shape and the devices that used it.",null);
+M(1,"Which are common reasons a phone battery drains faster than normal? (Select all that apply.)",["Background apps refresh constantly","Screen brightness is set to maximum","Weak signal makes the radio search over and over"],["A screen protector is installed","The phone uses a USB-C cable","Airplane mode is turned on"],"Heavy background activity, bright screens and poor signal all drain the battery. Airplane mode reduces drain.",null);
+Q(1,"A phone fingerprint sensor stopped working after a screen replacement. What is the most likely cause?",["The fingerprint sensor ribbon is not connected, or the replacement part is not compatible","The phone needs a newer Android version","The Bluetooth radio is turned off","The SIM tray is worn"],"Biometric sensors are tied to the display or cable assembly. Reseat the ribbon or fit a matching part.",null);
+Q(1,"A laptop Wi-Fi drops only when the lid is closed. What is the most likely cause?",["An antenna cable is pinched in the hinge","The RAM is too slow","The keyboard backlight is on","The hard drive is almost full"],"Antenna cables run through the hinges. Pinching them when the lid closes weakens or breaks the signal.","laptop");
+Q(1,"Which sensor turns off the phone screen during a call when you hold it to your ear?",["Proximity sensor","Gyroscope","Barometer","Magnetometer"],"The proximity sensor detects your face and disables touch so you do not hang up by accident.",null);
+Q(1,"A user cannot see their phone in File Explorer when it is connected by USB. What should you check first?",["Unlock the phone and set the USB mode to File Transfer (MTP)","Install a new SIM card","Turn on the mobile hotspot","Replace the charging coil"],"The phone must be unlocked and set to file transfer, or the PC only sees it as a charging device.",null);
+Q(1,"Which feature lets a phone print to an office printer on the same Wi-Fi network without a separate driver download?",["AirPrint or Mopria mobile printing","NFC tap","Bluetooth tethering","Mobile hotspot"],"AirPrint (Apple) and Mopria (Android) find printers on the local network and print directly.",null);
+Q(1,"Which cellular standard is the fifth generation of mobile wireless technology?",["5G NR","CDMA2000 1x","EDGE","LTE Cat-1 only"],"5G NR is the current cellular standard. EDGE and CDMA2000 are older 2G and 3G technologies.",null);
+// ---------- DOMAIN 2: NETWORKING ----------
+Q(2,"Which port does Remote Desktop Protocol (RDP) use by default?",["3389","22","5900","23"],"RDP uses TCP 3389. SSH uses 22, VNC commonly uses 5900 and Telnet uses 23.",null);
+Q(2,"A technician needs encrypted command-line access to a Linux server. Which protocol and port should be used?",["SSH on port 22","Telnet on port 23","FTP on port 21","HTTP on port 80"],"SSH encrypts the session. Telnet sends everything in clear text.",null);
+Q(2,"Which port does SMB use for file sharing on modern Windows networks?",["445","139","137","3389"],"SMB runs directly over TCP 445. Port 139 is the older NetBIOS method.",null);
+Q(2,"Which port does HTTPS use by default?",["443","80","8080","8443"],"HTTPS is HTTP over TLS on port 443. Port 80 is plain HTTP.",null);
+Q(2,"A mail client submits outgoing mail with STARTTLS. Which port is used?",["587","25","110","143"],"Port 587 is the mail submission port. Port 25 is for server-to-server relay.",null);
+Q(2,"Which port does IMAP over SSL (IMAPS) use?",["993","143","110","995"],"IMAPS uses TCP 993. Plain IMAP uses 143 and POP3 over SSL uses 995.",null);
+Q(2,"Which port do network devices use to synchronize their clocks?",["123 (NTP)","53 (DNS)","67 (DHCP server)","161 (SNMP)"],"NTP uses UDP 123. DNS uses 53, DHCP servers use 67 and SNMP uses 161.",null);
+Q(2,"A network manager polls a switch with SNMP. Which UDP port does the switch agent listen on?",["161","162","514","69"],"SNMP agents listen on UDP 161. Traps are sent to UDP 162.",null);
+Q(2,"A host has IP address 192.168.10.45 with a /24 mask. What is its network address?",["192.168.10.0","192.168.10.1","192.168.0.0","192.168.10.255"],"A /24 mask keeps the first three octets. 192.168.10.255 is the broadcast address.",null);
+Q(2,"How many usable host addresses are in a /28 subnet?",["14","16","30","6"],"A /28 has 16 addresses. Remove the network and broadcast addresses and 14 usable hosts remain.",null);
+Q(2,"Which address range is APIPA, used when a PC cannot reach a DHCP server?",["169.254.0.0/16","192.168.0.0/16","10.0.0.0/8","127.0.0.0/8"],"APIPA gives the PC a 169.254.x.x address so it can talk only on its own local segment.","dora");
+Q(2,"Which address is a private RFC 1918 address that is not routed on the internet?",["172.20.5.9","172.32.1.1","8.8.8.8","1.1.1.1"],"Private ranges are 10/8, 172.16/12 and 192.168/16. 172.32.x.x is outside the private block.",null);
+Q(2,"Which address always refers to the local computer itself (loopback)?",["127.0.0.1","0.0.0.0","255.255.255.255","169.254.1.1"],"127.0.0.1 is the loopback address. Use it to test the local TCP/IP stack.",null);
+Q(2,"A home router lets many devices share one public IP address. What is this feature called?",["NAT (Network Address Translation)","DHCP reservation","VLAN trunking","Port mirroring"],"NAT rewrites private addresses to the one public address and tracks each session.","nat");
+Q(2,"Which switch port setting carries traffic for several VLANs between two switches?",["Trunk port (802.1Q tagged)","Access port","Mirror port","Console port"],"A trunk carries tagged frames for many VLANs. An access port belongs to one VLAN.",null);
+Q(2,"Which cable is the best choice for 10 Gbps over 100 m of copper?",["Cat6a","Cat5e","Cat3","RG-6 coaxial"],"Cat6a supports 10GBASE-T to 100 m. Cat5e is limited to 1 Gbps at that distance.",null);
+Q(2,"Which fiber type is used for long distances with a single light path?",["Single-mode fiber (SMF)","Multimode fiber (MMF)","Plastic optical fiber","Coaxial cable"],"Single-mode has a small core and reaches kilometers. Multimode is for shorter runs.",null);
+X(2,"Match each connector to its use.",[["RJ-45","Ethernet patch cable"],["LC","Compact fiber connector"],["SC","Push-pull fiber connector"],["F-type","Cable TV and broadband coax"]],"RJ-45 is copper Ethernet. LC and SC are fiber. F-type is coax.",null);
+Q(2,"A technician must find which switch port a wall jack connects to. Which tool is used?",["Toner and probe (tone generator)","Crimper","Punch-down tool","Loopback plug"],"The toner sends a tone down the cable and the probe finds the matching port.",null);
+Q(2,"Which tool seats wires into a 110 or Krone patch panel block?",["Punch-down tool","Cable stripper","Crimper","Fiber cleaver"],"A punch-down tool pushes each wire into its IDC contact on the block.",null);
+Q(2,"Which Wi-Fi standard operates in the 6 GHz band?",["Wi-Fi 6E (802.11ax)","802.11n","802.11g","802.11ac"],"Wi-Fi 6E adds 6 GHz. 802.11n uses 2.4 and 5 GHz, 802.11g uses 2.4 GHz only, 802.11ac uses 5 GHz only.",null);
+Q(2,"Which Wi-Fi security protocol is recommended today and replaces the broken WEP?",["WPA3 (or WPA2 with AES at minimum)","WEP 64-bit","WPA with TKIP","Open network with MAC filtering"],"WEP is broken. WPA2 with AES and WPA3 are current. MAC filtering is easy to bypass.",null);
+Q(2,"Which 2.4 GHz channels do not overlap when using 20 MHz width?",["1, 6 and 11","2, 3 and 4","1, 2 and 3","5, 7 and 9"],"Channels 1, 6 and 11 are spaced far enough apart to avoid overlapping.",null);
+Q(2,"A PC has IP 169.254.14.22 and cannot reach the internet. What is the most likely cause?",["No DHCP server was reachable to issue a lease","The printer driver is outdated","The browser cache is full","The DNS suffix is misspelled"],"169.254 means the PC got no DHCP lease. Check the cable, the switch and the DHCP server.","dora");
+Q(2,"Which Windows command gets a new DHCP lease for the network adapter?",["ipconfig /renew","ipconfig /flushdns","ipconfig /all","netstat -r"],"Use ipconfig /release to drop the lease, then ipconfig /renew to get a new one.",null);
+Q(2,"Which Windows command shows entries in the local DNS resolver cache?",["ipconfig /displaydns","ipconfig /registerdns","nslookup /cache","arp -a"],"ipconfig /displaydns lists cached lookups. Clear them with ipconfig /flushdns.",null);
+Q(2,"Which Windows command shows the hop-by-hop route to a remote host?",["tracert","ping -t","netstat -a","nslookup"],"tracert lists each router on the path and the time to reach it.",null);
+Q(2,"Which command shows the IP-to-MAC address table on the local network?",["arp -a","ipconfig /all","netstat -an","hostname"],"arp -a lists the neighbors the PC has learned through ARP.",null);
+Q(2,"Which network zone holds a public web server so it is separated from the internal LAN?",["DMZ (screened subnet)","Native VLAN","Guest network","Loopback zone"],"The DMZ sits between the internet and the LAN, so a compromised web server cannot reach internal hosts directly.",null);
+Q(2,"A PC on 10.0.0.25/24 can ping the file server on the same subnet but not any internet address. What should you check first?",["The default gateway setting","The printer queue","The monitor resolution","The browser home page"],"Local pings work without a gateway. Internet traffic needs the correct default gateway.",null);
+// ---------- DOMAIN 3: HARDWARE ----------
+Q(3,"A user pushes a DDR5 module into a DDR4 slot. What happens?",["It will not fit: the notch is in a different position and the slot is keyed for DDR4","It fits and runs at half speed","It fits and the extra bandwidth is used","It fits but the PC will not boot"],"DDR4 and DDR5 use different keying and voltages, so the module cannot seat in the wrong slot.","ram");
+Q(3,"Which memory module form factor is used in most laptops?",["SO-DIMM","DIMM","RDIMM","Micro-DIMM"],"SO-DIMM is the short module used in laptops and small PCs. DIMM is the full-size desktop module.","ram");
+Q(3,"To enable dual-channel memory on most boards, which slots should two matching modules go in?",["The same-color slots for each channel, such as A2 and B2","Any two slots, as long as the sizes differ","A1 and A2 only","The two slots closest to the CPU fan"],"Dual channel needs one module in each channel. Check the board manual for the correct color-coded pairs.","ram");
+Q(3,"Which storage device has no moving parts and is fastest for booting an operating system?",["SSD","7200 RPM hard drive","Optical drive","Tape drive"],"An SSD uses flash memory with no spinning platters or heads, so it is far faster for boot and random access.","storage");
+Q(3,"What does the M.2 size code 2280 mean?",["22 mm wide and 80 mm long","22 mm wide and 42 mm long","22 mm wide and 110 mm long","80 mm wide and 22 mm long"],"The first two digits are the width (22 mm) and the last two are the length (80 mm).","m2");
+Q(3,"Which two cables connect a standard SATA hard drive to a desktop motherboard and power supply?",["SATA data cable and SATA power connector","IDE 40-pin ribbon and Molex","eSATA cable only","Mini-SAS SFF-8643 cable"],"SATA needs a data cable to the motherboard and a 15-pin power connector from the PSU.","sata");
+Q(3,"Which RAID level mirrors two drives so data survives one drive failure?",["RAID 1","RAID 0","RAID 5","RAID 6"],"RAID 1 writes the same data to both drives. RAID 0 has no redundancy.","storage");
+Q(3,"Which RAID level stripes data across drives for speed but has no redundancy?",["RAID 0","RAID 1","RAID 5","RAID 6"],"RAID 0 spreads data across drives. One drive failure loses everything.","storage");
+Q(3,"What is the minimum number of drives needed for RAID 5?",["3","2","4","5"],"RAID 5 stripes data with distributed parity and needs at least 3 drives.","storage");
+Q(3,"Which connector supplies the CPU with dedicated power on a modern motherboard?",["EPS 8-pin (4+4) connector","PCIe 6+2 connector","SATA 15-pin connector","Molex 4-pin connector"],"The EPS (ATX12V) connector feeds the CPU voltage regulators. PCIe connectors power graphics cards.",null);
+Q(3,"Which connector provides main power to the motherboard?",["ATX 24-pin connector","EPS 8-pin connector","Molex 4-pin connector","Berg 4-pin floppy connector"],"The 24-pin ATX connector powers the motherboard. The 8-pin EPS powers the CPU.",null);
+Q(3,"A new graphics card needs an 8-pin PCIe power connector. What must you verify before installing it?",["The PSU has enough wattage and a free 8-pin PCIe cable","The sound card is a 5.1 model","The case has a front USB 3.2 header","The RAM is DDR4 and not DDR5"],"The GPU power draw and the PSU rating come first. An undersized PSU causes crashes under load.",null);
+Q(3,"Which motherboard form factor is the smallest common desktop size?",["Mini-ITX","ATX","Micro-ATX","E-ATX"],"Mini-ITX boards are 170 x 170 mm. ATX is the full-size standard.",null);
+Q(3,"What is applied between the CPU and its heatsink to improve heat transfer?",["Thermal paste (thermal compound)","Dielectric grease","Solder flux","Anti-static foam"],"Thermal compound fills the tiny gaps between metal surfaces so heat flows into the cooler.",null);
+Q(3,"A CPU reaches 95 degrees C and throttles right after the heatsink was refitted. What is the most likely cause?",["Thermal paste missing or the cooler not mounted firmly","Too much system RAM","An old sound driver","A loose monitor cable"],"Poor paste contact or an uneven mount leaves a hot spot. Remove the cooler, re-apply paste and remount evenly.",null);
+Q(3,"What does a 4-pin PWM fan header do?",["Controls fan speed with a pulse-width signal","Supplies only 12 V with no speed control","Reads the CPU temperature only","Powers the USB ports on the case"],"PWM fans take a control signal from the motherboard to set speed. 3-pin fans run at fixed or voltage-controlled speed.",null);
+Q(3,"Which firmware replaces the legacy BIOS on modern PCs and supports Secure Boot?",["UEFI","CMOS","EEPROM only","POST"],"UEFI is the modern firmware interface. CMOS is the memory that stores settings and POST is the startup self-test.",null);
+Q(3,"A PC loses the correct date and time after being powered off. Which part is most likely failing?",["CMOS coin-cell battery (CR2032)","24-pin ATX connector","SSD controller","Rear chassis fan"],"The CMOS battery keeps the real-time clock running when the PC is off. Replace the CR2032 cell.",null);
+Q(3,"Which laser printer part applies a uniform electrical charge to the drum before the image is written?",["Primary charge roller","Fuser assembly","Pickup roller","Duplexer"],"The charge roller prepares the drum surface. The fuser melts the toner onto the page.",null);
+Q(3,"An inkjet prints faint lines and gaps in one color. What is the best first fix?",["Run a nozzle check, then a head cleaning cycle","Replace the paper tray","Reinstall the network driver","Replace the fuser assembly"],"Dried ink blocks nozzles. Run a nozzle check first and clean only as needed, because cleaning uses ink.",null);
+Q(3,"Which precaution protects components when working inside a PC?",["Wear an anti-static wrist strap clipped to a grounded point","Work on a carpet in rubber-soled shoes","Touch the power supply to discharge yourself","Work with the PC on a plastic bag"],"Grounding equalizes your static charge with the chassis so it does not flow through the board.",null);
+Q(3,"Which UPS type feeds the load from the battery at all times through double conversion?",["Online (double-conversion) UPS","Standby (offline) UPS","Line-interactive UPS","Surge protector strip"],"Online UPSs give the cleanest power. Standby and line-interactive models switch to battery only when needed.","ups");
+Q(3,"Which expansion slot type is used by modern graphics cards?",["PCIe x16","PCI 32-bit","AGP","ISA"],"PCIe x16 is the high-bandwidth slot for GPUs. PCI, AGP and ISA are older standards.",null);
+Q(3,"Which display cable carries both video and audio on one cable and is common on TVs?",["HDMI","VGA","DVI-D single-link","S-Video"],"HDMI sends digital video and audio together. VGA carries analog video only.",null);
+Q(3,"Which display connector is a locking port often used for high refresh-rate monitors?",["DisplayPort","VGA","Composite RCA","DVI-I"],"DisplayPort supports high bandwidth and high refresh rates and has a latching connector.",null);
+Q(3,"Which port is used for a console connection to a network switch via a serial cable on older gear?",["DB-9 (RS-232 serial)","RJ-45 Ethernet","DB-25 parallel","Mini-DIN PS/2"],"Older switches and routers use a DB-9 RS-232 console port. The console is used for setup and recovery.",null);
+Q(3,"On a PC sound jack, which color is normally used for line-out to the front speakers?",["Green","Pink","Blue","Orange"],"Green is front line-out. Pink is the microphone, blue is line-in and orange is center and subwoofer.",null);
+Q(3,"After adding a second drive, a PC will not boot the OS. What is the most likely fix?",["Set the OS drive first in the boot order in UEFI settings","Reflash the GPU firmware","Replace the 24-pin ATX cable","Reinstall the printer driver"],"The firmware boots from the first device in its list that has a valid boot loader. Put the OS drive first.","boot");
+Q(3,"Before opening a PC case, what is the correct first step?",["Shut down, unplug the power cord, then press the power button to drain residual power","Open the case while it runs to watch the fans","Remove the RAM while the PC is still powered on","Leave it on and unplug only the monitor"],"Unplugging and draining residual power prevents shocks and damage to parts.",null);
+Q(3,"Which certification rates how efficiently a PSU converts AC to DC, with levels such as Bronze, Gold and Platinum?",["80 PLUS","Energy Star","UL 94 V-0","ATX 3.0"],"80 PLUS levels show PSU efficiency. ATX 3.0 is a design standard, not an efficiency rating.",null);
+Q(3,"What does a hard drive SMART feature report?",["Health warnings such as reallocated sectors and read errors","Encryption status of the data","Drive speed boost settings","Network share status"],"SMART reads drive health counters. Warnings mean back up now and plan a replacement.",null);
+M(3,"Which parts are normally found on a motherboard? (Select all that apply.)",["CPU socket","RAM slots","Chipset","PCIe slots"],["SATA power supply","Hard drive platters","Optical lens assembly"],"Motherboards hold the CPU socket, memory slots, chipset and expansion slots.",null);
+O(3,"Put the steps to install a CPU in the correct order.",["Power off and unplug the PC","Lift the socket retention arm","Align the CPU notch and drop it in without force","Lower and lock the retention arm","Apply thermal paste and mount the cooler"],"Power off, open the socket, seat the CPU, lock it, then add paste and the cooler.",null);
+X(3,"Match each storage type to its description.",[["SATA SSD","2.5-inch drive using a SATA cable"],["NVMe M.2 SSD","Plugs directly into an M.2 slot"],["HDD","Spinning magnetic platters"],["Optical drive","Reads and burns CDs and DVDs"]],"Know the physical form and interface of each storage device.",null);
+Q(3,"Which CPU socket is used by AMD Ryzen 7000 desktop processors?",["AM5","AM4","LGA1700","TR4"],"AM5 is the socket for Ryzen 7000. AM4 is the previous generation and LGA1700 is an Intel socket.",null);
+Q(3,"Which socket is used by Intel 12th to 14th gen desktop processors?",["LGA1700","LGA1151","AM5","TR4"],"LGA1700 is the Intel socket for 12th to 14th gen Core. LGA1151 is an older Intel socket.",null);
+Q(3,"Which CPU package has pins on the processor, with matching holes in the socket?",["PGA (pin grid array)","LGA (land grid array)","BGA (soldered)","SECC cartridge"],"PGA CPUs have pins. LGA CPUs have flat pads and the pins sit in the socket.",null);
+Q(3,"Which battery chemistry is used in most modern laptop batteries?",["Lithium-ion (Li-ion)","Lead-acid","Nickel-cadmium","Alkaline AA"],"Li-ion stores more energy per kilogram. Lead-acid is used in UPS and car batteries.",null);
+Q(3,"A desktop hard drive makes grinding and clicking noises. What should you do first?",["Back up the data now and plan to replace the drive","Remove the RAM and restart","Disable the sound card","Update the GPU driver"],"Grinding often means head or platter failure. Back up immediately and stop running the drive.",null);
+Q(3,"Which component converts AC mains power into the low-voltage DC used by PC parts?",["Power supply unit (PSU)","Inverter","Transformer on the monitor","Surge protector"],"The PSU rectifies and regulates power. An inverter does the reverse, DC to AC.",null);
+Q(3,"Which memory type detects and corrects single-bit errors and is common in servers?",["ECC memory","SO-DIMM laptop memory","GDDR6 graphics memory","Non-parity desktop DIMM"],"ECC memory corrects single-bit errors, which protects servers from silent data corruption.",null);
+Q(3,"A desktop reboots only when a demanding game starts. Which hardware is the most likely cause?",["Insufficient or failing power supply","Too many browser tabs","Outdated monitor firmware","Wrong keyboard layout"],"Load spikes reveal a weak PSU. Test with a known-good PSU rated for the system.",null);
+// ---------- DOMAIN 4: VIRTUALIZATION & CLOUD ----------
+Q(4,"Which hypervisor type installs directly on the hardware with no host operating system underneath?",["Type 1 (bare-metal), such as VMware ESXi or Hyper-V Server","Type 2 hosted, such as VirtualBox on Windows","Application virtualization, such as App-V","Terminal server session"],"Type 1 runs on bare metal in data centers. Type 2 runs as an app on top of a desktop OS.",null);
+Q(4,"A VM needs internet access and should share the host IP address. Which network mode should you choose?",["NAT","Bridged","Host-only","Internal only"],"NAT gives the VM private addressing behind the host, so it reaches the internet with no extra IP.","nat");
+Q(4,"Which network mode gives a VM its own IP address on the same LAN as the host?",["Bridged","NAT","Host-only","Private VLAN"],"Bridged mode connects the VM directly to the physical network, so it gets an address from the LAN DHCP.",null);
+Q(4,"A lab VM must talk only to the host and other VMs, with no internet access. Which mode should you use?",["Host-only network","Bridged adapter","Default NAT","Wi-Fi tethering"],"Host-only creates an isolated virtual network between the host and its VMs.",null);
+Q(4,"Why take a snapshot of a VM before a risky update?",["To roll the VM back to its previous state if the update fails","To increase the speed of the virtual disk","To create a permanent off-site backup automatically","To free RAM on the host"],"A snapshot captures the VM state so you can revert. It is not a replacement for a full backup.",null);
+Q(4,"Why should snapshots not be the only backup of a VM?",["They depend on the same disk chain and storage, so a storage failure takes them too","They cannot restore any data at all","They only work on Linux guests","They slow the host CPU permanently"],"If the storage fails, the snapshots fail too. Keep a separate full backup.",null);
+Q(4,"A company rents virtual servers and manages the operating system itself. Which cloud model is this?",["IaaS","PaaS","SaaS","FaaS"],"IaaS gives you virtual machines, storage and networking. You manage the OS and everything above it.",null);
+Q(4,"A developer deploys code to a managed platform that handles the OS and runtime. Which cloud model is this?",["PaaS","IaaS","SaaS","Hybrid cloud"],"PaaS manages the platform. The customer manages the application and its data.",null);
+Q(4,"Staff use a hosted email service in a web browser and do not manage any servers. Which cloud model is this?",["SaaS","IaaS","PaaS","Private cloud"],"SaaS is a finished application you use over the internet.",null);
+Q(4,"A company keeps payroll on its own servers and runs its public website in the cloud. Which deployment model is this?",["Hybrid cloud","Public cloud","Community cloud","Private cloud only"],"Hybrid cloud mixes private on-premises systems with public cloud services.",null);
+Q(4,"Which cloud storage type stores files as objects accessed through an HTTP API, for example a photo archive?",["Object storage","Block storage","Direct-attached disk","Tape library"],"Object storage suits unstructured files. Block storage acts like a raw disk for databases.",null);
+Q(4,"A database server in the cloud needs a raw volume with low latency. Which storage type fits?",["Block storage","Object storage bucket","Archive tier","Email attachment store"],"Block storage presents volumes that the OS formats, which suits databases.",null);
+Q(4,"In IaaS, who is normally responsible for patching the guest operating system?",["The customer","The cloud provider","The hardware vendor","The internet service provider"],"The provider secures the physical infrastructure. The customer secures what runs on it.",null);
+Q(4,"Which technology shares the host OS kernel and starts much faster than a full virtual machine?",["Containers","Full virtual machines","Bare-metal servers","Thin clients"],"Containers package an app with its libraries and share the host kernel.",null);
+Q(4,"Users on thin clients need a full Windows desktop hosted in the data center. Which technology provides this?",["VDI (virtual desktop infrastructure)","Hyper-V checkpoint","Cloud bursting","Application sandboxing"],"VDI runs desktops on central servers, and each desktop is streamed to the thin client.",null);
+Q(4,"A team wants code to run only on demand, billed per execution, with no servers to manage. Which model is this?",["Serverless (FaaS)","Dedicated hosting","Colocation","Virtual desktop"],"Serverless runs functions in response to events and scales automatically.",null);
+Q(4,"Which model processes data near its source, such as factory sensors, before sending results to the cloud?",["Edge computing","Cloud bursting","Mainframe batch processing","Thin client computing"],"Edge computing cuts latency and bandwidth by processing data locally.",null);
+// ---------- DOMAIN 5: HARDWARE & NETWORK TROUBLESHOOTING ----------
+Q(5,"A newly built PC shows no display while the fans spin. What is the best first step?",["Reseat the RAM, then test with one module in the primary slot","Reinstall Windows from a USB stick","Replace the monitor and the keyboard","Update the printer driver"],"Test the basics first: RAM seating, one module and the display cable. Change one thing at a time.",null);
+Q(5,"A PC shows No boot device found after power-on. What should you check first?",["BIOS boot order and whether the OS drive is detected","The printer queue","The Wi-Fi password","The screen brightness"],"If the drive is not detected, check its cable and power. If it is detected, fix the boot order.","boot");
+Q(5,"A PC shows a memory management blue screen right after a RAM upgrade. What should you do?",["Run a memory diagnostic and test each module alone","Replace the Wi-Fi card","Install a bigger monitor","Reset the printer to factory settings"],"A bad or mismatched module causes this. Testing one stick at a time finds the failure.",null);
+Q(5,"Windows is very slow and Task Manager shows disk usage at 100 percent. What should you check next?",["The process causing the disk load, and drive health with a SMART check","The wallpaper and screen saver","The number of monitors connected","The screen resolution"],"Find the process using the disk and check drive health. Malware and failing drives are common causes.","storage");
+Q(5,"A desktop shuts down after 20 minutes of gaming. Which cause should you check first?",["Dust-clogged fans and heatsinks, or failing cooling","The wallpaper is too bright","A wireless keyboard is connected","The web browser is out of date"],"Thermal shutdown means heat. Clean the filters and fans and check the CPU cooler.","cooling");
+Q(5,"The monitor shows no signal but the PC fans run. What should you check first?",["The video cable and the monitor input source setting","The CMOS battery","The network adapter driver","The keyboard layout"],"Make sure the cable is in the graphics card and the monitor is set to the same input.",null);
+Q(5,"A phone cannot join the office Wi-Fi after the password was changed. What should you do?",["Forget the network on the phone and re-enter the new password","Replace the SIM card","Turn on airplane mode permanently","Buy a new phone model"],"Saved credentials are out of date. Forget the network and reconnect.",null);
+Q(5,"A printer prints garbled text only from a newly installed PC. What is the most likely cause?",["The wrong or outdated printer driver for that OS","The toner is too full","Too little RAM in the printer","The paper is too thick"],"The driver translates print jobs for the printer. A wrong driver produces garbage output.","printers");
+Q(5,"The printer shows a paper jam, but no paper is visible. What is the best first step?",["Open every access door and check rollers and sensors for a small torn piece","Replace all the ink cartridges","Reset the DNS server","Turn the printer on its side to clear it"],"Torn scraps hide in rollers or behind doors and trigger a false jam.","printers");
+Q(5,"Wi-Fi in one office is slow only in the morning. What is the most likely cause?",["Channel congestion or too many connected devices at peak times","A broken keyboard","The printer is set to color","The screen brightness is too low"],"Scan the Wi-Fi channels and count connected devices during peak use.","wifi");
+Q(5,"Users report Wi-Fi drops near the kitchen microwave. What is the best fix?",["Move the clients to the 5 GHz band or change the 2.4 GHz channel","Replace the keyboard","Turn off the monitor","Install more printers"],"Microwave ovens emit around 2.4 GHz. The 5 GHz band avoids that interference.","wifi");
+Q(5,"Only one website fails to load while all others work. What should you check first?",["The local DNS cache and the DNS record for that site","The network switch model","Whether the PC needs a new Windows edition","The printer share name"],"If other sites work, the network is fine. Flush the DNS cache and check the record.","dns");
+Q(5,"A user gets Access denied when opening a shared folder. What should you check?",["NTFS and share permissions for the user or their group","The network cable type","The printer spooler service","Available RAM on the file server"],"Both NTFS and share permissions must allow access. Check the group membership.",null);
+Q(5,"A phone can make calls but has no mobile data. What should you check first?",["Mobile data is switched on and the APN settings match the carrier","The screen protector","The camera cache","The ringtone volume"],"Voice calls work on their own network. Check the data switch and the APN.",null);
+Q(5,"A Bluetooth headset connects but no sound plays. What is the most likely fix?",["Set the headset as the default playback device","Replace the phone battery","Reinstall the printer driver","Format the phone"],"Audio goes to the default output device. Select the headset in the sound settings.",null);
+Q(5,"A laptop runs on AC power but the battery shows not charging. What should you check first?",["The charger wattage and the battery health report","The wallpaper","The BIOS version 1.0","The Bluetooth version"],"Use a correct-wattage charger and check the battery health report. Replace a failed battery.","battery");
+Q(5,"A laptop keyboard repeats one key and types double letters. What is the most likely cause?",["A worn key switch or a loose keyboard ribbon","A bad Wi-Fi card","An old monitor driver","The firewall is turned on"],"Ribbon and switch faults cause repeats and dead keys. Reseat the ribbon, then replace the keyboard if needed.",null);
+Q(5,"Scanned documents go to the wrong folder. What should you check?",["The scan-to-folder destination and the user permissions on it","The printer toner level","The screen calibration","The scanner glass"],"Scan destinations are stored in the device settings. Check the path and the permissions.","printers");
+Q(5,"Files are renamed with a .locked extension and a ransom note appears. What should the technician do first?",["Disconnect the PC from the network and report the incident","Pay the ransom quickly to recover the files","Restart the PC and keep working","Reinstall the printer driver"],"Isolate the machine to stop the spread, then report it. Do not pay, and do not delete the evidence.",null);
+Q(5,"A user received an email asking for a password to avoid account closure. What should they do?",["Report it to IT and do not click or enter credentials","Forward it to all colleagues as a warning","Click the link to verify the account","Reply with the password to confirm"],"Phishing asks for credentials. Report it and never reply or click.",null);
+Q(5,"A user account is locked after several failed sign-ins. What should you check before unlocking it?",["Whether a device has an old saved password that keeps retrying","The screen resolution of the user PC","The printer default tray","The date of the company logo"],"Repeated lockouts often come from a phone or service that keeps retrying an old password.",null);
+Q(5,"A laptop does not wake from sleep. What should you check first?",["Power settings, wake timers and driver updates","The screen protector","The USB drive format","The printer queue"],"Sleep problems usually come from drivers or wake settings.",null);
+Q(5,"After cloning a drive, the PC shows Operating system not found. What is the most likely cause?",["The boot order does not point to the cloned OS drive","The Wi-Fi password was changed","The screen is too bright","The keyboard layout is wrong"],"After cloning, the firmware boot order or the boot files must point to the new drive.","boot");
+Q(5,"A printer stopped working after a Windows update. What is the best fix?",["Roll back or reinstall the driver version that matches the OS","Replace the network cable","Reset the router","Remove the battery from the printer"],"Updates can break older drivers. Reinstall a compatible version.","printers");
+Q(5,"A mapped network drive disappears after every reboot. What should you do?",["Reconnect it with Reconnect at sign-in and check the server is online","Replace the monitor","Turn off the printer","Raise the screen refresh rate"],"Mapped drives need the reconnect option and a server that is available at sign-in.",null);
+Q(5,"A tablet touch becomes erratic after it was dropped. What should you check?",["The digitizer connection and calibration, and whether the glass is cracked","The Bluetooth name","The power plan","The Wi-Fi channel"],"Drops often loosen the digitizer cable or crack the glass.",null);
+Q(5,"A fan rattles after a new graphics card is installed. What is the most likely cause?",["The fan connector is loose or the cooler is not mounted evenly","The RAM is too fast","The monitor cable is loose","The sound card is too loud"],"Check the cooler mounting screws and the fan cable. Uneven pressure causes rattles.",null);
+Q(5,"A printer will not print on both sides. What should you check?",["The duplex unit is installed and enabled in the driver settings","The toner color","The Wi-Fi password","The scanner paper size"],"Duplex needs the duplexer hardware and the driver setting turned on.","printers");
+Q(5,"A scanner adds a black line to every scanned page. What should you do?",["Clean the scanner glass and the document feeder rollers","Replace the printer driver","Change the DNS server","Turn off the Wi-Fi"],"Dirt on the glass or the feeder rollers causes repeating lines.","printers");
+Q(5,"An iPhone shows No SIM card after a restart. What should you check first?",["Reseat the SIM and confirm service is active with the carrier","Replace the touch screen","Clear the browser cache","Update the printer driver"],"Reseat the SIM tray and check the carrier account before replacing hardware.",null);
+Q(5,"A PC clock is three hours off and time sync does not fix it. What should you check?",["The time zone, and the CMOS battery if the time resets after shutdown","The printer language setting","The monitor refresh rate","The Wi-Fi channel"],"A wrong time zone shifts the hour. A dead CMOS battery resets the clock after power loss.",null);
+Q(5,"A monitor flickers at one refresh rate only. What is the best fix?",["Set a refresh rate the monitor supports and update the GPU driver","Replace the keyboard","Lower the printer resolution","Change the DNS server"],"Unsupported refresh rates cause flicker. Pick one the monitor lists as supported.",null);
+Q(5,"Email attachments will not open in Outlook. What should you check first?",["Whether policy blocks the file type, then repair the Office installation","The printer cartridge","The screen wallpaper","The mouse speed"],"Blocked file types and damaged Office installations are the common causes.","mail");
+Q(5,"A switch port LED stays amber and there is no link. What should you check first?",["The cable, and that it is in a known-good port at both ends","The printer toner","The monitor brightness","The Bluetooth version"],"Test with a known-good cable and port. Amber with no link often means a cable or speed mismatch.",null);
+Q(5,"A laptop slows down and gets very hot only when running on battery. What is the most likely cause?",["The power plan limits CPU performance on battery","The screen is too large","The keyboard has a macro","The Wi-Fi is set to 5 GHz"],"Battery power plans cap CPU speed. Check the power mode and the cooling.",null);
+Q(5,"A desktop reboots under heavy load but works when idle. Which cause is most likely?",["Insufficient or failing power supply","A wrong keyboard layout","Too many browser tabs","An old monitor firmware"],"Load spikes reveal a weak PSU. Test with a known-good PSU rated for the system.",null);
+Q(5,"A USB mouse jumps around the screen. What should you try first?",["Another USB port and a different mouse cable","A new monitor","A new Wi-Fi channel","A new printer"],"Test the mouse on another port. A damaged cable or interference causes jumps.",null);
+Q(5,"A phone camera shows a black screen after a drop. What is the most likely cause?",["A loose or damaged camera cable or module","Too little storage","A weak mobile signal","The ringtone is too loud"],"A drop loosens the camera module ribbon. Reseat it or replace the module.",null);
+Q(5,"A laser printer shows Toner low on a new cartridge that was just installed. What is the first check?",["Whether the protective tape or seal is still on the cartridge","The printer password","The DNS server","The Wi-Fi channel"],"Protective tape or a bad seal can trigger false readings. Remove the cartridge and check it.","laser");
+Q(5,"A shared printer shows Offline on every PC. What should you check first?",["The printer power and network connection, and that its IP address has not changed","The PC wallpaper","The monitor resolution","The browser version"],"Offline on every PC means the printer itself or its network address changed.","printers");
+Q(5,"A virtual machine runs very slowly and the host RAM is nearly full. What is the best fix?",["Reduce the VM memory allocation or move a VM to another host","Increase the VM disk to 2 TB","Install a faster mouse","Switch the VM to Wi-Fi"],"Memory pressure forces swapping. Balance VMs across hosts or add RAM.","hyper");
+Q(5,"A browser keeps redirecting to an unknown search page. What should you do first?",["Scan for malware and check extensions and proxy settings","Replace the monitor","Update the printer firmware","Turn off the keyboard"],"Redirects are usually malware or a rogue extension. Scan, remove the extension and check proxy settings.",null);
+Q(5,"A fiber link shows no light at the receiver. What should you check first?",["Clean the fiber connectors and confirm the TX and RX ends are correct","Replace the patch panel label","Change the DHCP scope","Reinstall the switch firmware"],"Dirty connectors and swapped TX and RX cause most fiber failures. Clean and check polarity.",null);
+Q(5,"A laptop Wi-Fi is weak after the case was moved. What is the most likely cause?",["A loose Wi-Fi antenna cable inside the case","A full hard drive","The keyboard layout was changed","The printer is turned off"],"Moving a laptop can unseat antenna cables. Check the connections inside.",null);
+Q(5,"A kiosk tablet freezes after about two days of use. What should you check first?",["Storage space and battery health, plus the reboot schedule","The screen calibration","The printer ink level","The Bluetooth device name"],"Full storage or a failing battery causes freezes. Check both and schedule a reboot.",null);
+
+// ---------- HELP-DESK TICKETS (3 stages each) ----------
+T("Laser prints have a black line down every page","Medium","Maria, accounting","Maria says: \"Everything I print has a thin black vertical line on the right side, even the test page. The toner is new.\"",5,"defects",[["What is your FIRST step in the troubleshooting method?",["Identify the problem: print a test page","Replace the toner cartridge to see if it helps","Reinstall the driver on Maria's PC","Order a replacement fuser assembly"],"Always identify and duplicate the problem first. A line on the printer's own test page rules out the PC/driver."],["The line appears on the printer's own test page, so it is NOT software. What is the most probable cause?",["Dirty or scratched drum or blade","Worn fuser assembly (heating fault)","Wrong paper type setting in the driver","Faulty network interface card"],"A defect on every page in the same place points to the drum, cleaning blade, or toner cartridge."],["You clean the drum area and the line is gone. What is the next step?",["Verify with several prints and document the fix","Close the ticket once the test page prints","Replace the toner cartridge as a precaution","Update the printer firmware before closing"],"Verify full functionality, then document findings, actions and outcome."]]);
+T("Laptop cannot see any Wi-Fi networks","Low","Karim, sales","Karim: \"My laptop says Wi-Fi is off. Other coworkers have signal. I think I pressed a key combo while typing.\"",5,"laptop",[["What should you check first?",["Fn key or switch toggling wireless","Reinstall the Wi-Fi driver now","Replace the internal Wi-Fi card","Reset the router to factory defaults"],"Rule out the simple cause first. Many laptops have an Fn+key or switch that turns off the radio."],["Wi-Fi is now enabled but Karim still cannot connect. Other devices connect to the same SSID. What next?",["Check airplane mode, forget network, reconnect","Replace the access point since others connect","Reset the router to factory defaults now","Reinstall the operating system right away"],"Only this device is affected, so concentrate on it: settings, saved profile, driver."],["It works. What is the best final step?",["Document the cause and teach the user about the Fn toggle","Replace the Wi-Fi card to prevent a recurrence","Disable the Fn key in the BIOS permanently","Close the ticket without further notes"],"Prevention + documentation completes the method."]]);
+T("Websites will not open but Teams works","High","Front desk","Reception reports: \"Chrome says the site can't be reached, yet Teams and our cloud phone work.\"",5,"cmds",[["Teams works so the internet link is up. Which test checks name resolution specifically?",["Ping an IP, then a name; use nslookup","Replace the Ethernet cable and retest","Reboot the switch and the router","Reinstall the browser on the PC"],"IP works and name fails -> DNS. nslookup confirms it."],["ping 8.8.8.8 works but ping google.com fails. What is the probable cause?",["DNS settings are wrong or unreachable","The default gateway is missing now","The NIC adapter is disabled","The Ethernet cable is miswired"],"Name resolution is broken. The path to the internet is fine."],["What is a good fix?",["Set a valid DNS server and flush the cache","Renew the IP lease and reboot the switch","Replace the NIC and reinstall its driver","Change the default gateway to 8.8.8.8"],"Correct DNS and flush the cache, then retest."]]);
+T("New PC has IP address 169.254.x.x","High","New hire, floor 2","A freshly set-up desktop on a wired port shows 169.254.88.4 and \"No internet\".",5,"ip",[["What does 169.254.x.x tell you?",["It failed to get a DHCP address (APIPA)","It is using a static public IP","The DNS server is unreachable","It joined a VPN tunnel"],"APIPA is a self-assigned fallback when no DHCP answer arrives."],["What is the best FIRST check?",["Cable, link lights and switch port","The DNS server settings on the PC","The Windows firewall rules","The browser proxy settings"],"Start with the physical layer - then the DHCP server/scope."],["Another PC on the same switch gets an IP normally. Which fix is most direct?",["Try another port or cable, then renew the lease","Replace the router since DHCP is clearly down","Set a static public IP on the PC","Disable the Windows firewall on every PC"],"Isolating the port or cable fits the evidence. Then ipconfig /release and /renew."]]);
+T("Gaming PC shuts off during games","Medium","Alex, designer","Alex: \"My PC runs fine for 10 minutes then turns off without warning when I render or play. Fans get really loud first.\"",5,"cooling",[["What is the most probable cause theory?",["Overheating","A failing hard drive","A corrupted video driver","A faulty network card"],"Loud fans, then shutdown under load = thermal protection."],["How do you test this theory?",["Check dust and fans; monitor temps under load","Run a disk check on the SSD drive","Reinstall the operating system fresh","Update the BIOS and the video driver"],"Test before replacing parts: temperatures prove or disprove the theory."],["The heatsink is clogged with dust and the thermal paste is dry. What should you do?",["Clean dust, reapply paste, verify temps, document","Replace the power supply without testing it","Reinstall the video driver and close the ticket","Disable thermal protection in the BIOS"],"Fix the cause, verify temperatures under load, and document."]]);
+T("PC beeps and shows nothing after RAM upgrade","High","Sam, IT intern","Sam installed two new memory sticks. Now the PC beeps repeatedly and the screen stays black.",5,"post",[["What do you check first?",["That the RAM is seated and the right type","That the monitor resolution is supported","That the CMOS battery is still fresh","That the drive contains an operating system"],"Reseating is the cheapest and most common fix. Also verify DDR generation and compatibility."],["Where do you look up the meaning of the beep pattern?",["The motherboard / BIOS manual","The RAM module's retail packaging","The Windows Event Viewer","The monitor user manual"],"Beep codes vary by BIOS vendor."],["The board has DDR4 slots; Sam bought DDR5. What is the solution?",["Return the DDR5 and buy compatible DDR4 modules","Update the BIOS so the board accepts DDR5","Add a DDR4-to-DDR5 adapter board","Install one module and disable dual channel"],"DDR generations are physically and electrically incompatible."]]);
+T("Phone battery is bulging","High","Priya, field tech","Priya brings a phone whose back cover is lifting; the screen looks pushed up.",1,"battery",[["What is the immediate priority?",["Safety: stop using and charging it","Back up the data, then keep using it","Discharge the battery fully, then recharge it","Press the cover back down with a clamp"],"A swollen lithium-ion battery can catch fire. No charging, no pressure, no puncture."],["Where should the damaged battery go?",["A designated e-waste / battery recycling point","Regular office trash after taping the terminals","The shredder with other devices","A sealed box in the supply closet indefinitely"],"Li-ion batteries are hazardous waste. Store on a non-flammable surface until recycled."],["How do you prevent this in future?",["Use manufacturer chargers, avoid heat, replace aging batteries","Charge overnight at full power every time","Use any cheap charger rated for the same voltage","Store the phone somewhere warm to keep the battery active"],"Heat, damage and cheap chargers are common causes."]]);
+T("Old PC is slow and clicking","High","Mr. Dubois, owner","The shop PC takes five minutes to boot and you can hear a rhythmic clicking from the case.",5,"storage",[["What do you do FIRST?",["Back up the data immediately","Run a defragmentation of the drive","Reformat the drive and reinstall Windows","Run Disk Cleanup to free space"],"Mechanical failure risk: protect the data before anything else."],["Which is the best long-term solution?",["Replace the HDD with an SSD and restore","Add more RAM to reduce disk activity","Upgrade the CPU to speed up booting","Reinstall Windows on the same HDD"],"The drive is failing. An SSD also gives a big performance boost."],["After the new SSD is installed, what do you do?",["Verify boot and apps, set up scheduled backups, document","Run a benchmark and then close the ticket","Verify boot only and close the ticket","Leave the old HDD connected as the boot drive"],"Verify, prevent (backups), document."]]);
+T("Laptop screen is almost black","Medium","Nina, HR","Nina's laptop turns on, you hear the Windows sound, but the screen looks black. Under bright light, you can faintly see icons.",5,"display",[["What does the faint image suggest?",["The LCD works but the backlight failed","The graphics card has completely failed","The system RAM modules are faulty","The operating system is corrupted"],"Faint image under a flashlight = backlight problem."],["How do you quickly confirm the GPU and OS are fine?",["Connect an external monitor","Reinstall the graphics driver","Reset the BIOS to defaults","Boot into Safe Mode"],"If the external monitor shows a normal picture, the internal panel/backlight/cable is at fault."],["The external monitor works. What is the repair?",["Replace the display, backlight or inverter","Replace the graphics card and reinstall the OS","Replace the motherboard as the first step","Reseat the RAM and reset the BIOS"],"The fault is isolated to the display path."]]);
+T("Can receive email but cannot send","Medium","Leila, marketing","Leila set up her mailbox on a new phone. She receives email normally, but outgoing mail fails.",1,"mail",[["Which protocol is responsible for SENDING mail?",["SMTP","IMAP","POP3","DNS"],"IMAP/POP3 receive. SMTP sends."],["Which outgoing settings are typically correct?",["SMTP with authentication on port 587 or 465","IMAP with authentication on port 993 (SSL)","POP3 without authentication on port 110","SMTP without authentication on port 25 only"],"Many ISPs block port 25. Use the submission port with authentication."],["Sending now works. What is the best final step?",["Send a test email, confirm, document settings","Remove and re-add the mailbox to confirm","Reset the phone to factory settings","Ask the user to test it later on"],"Verify and document."]]);
+T("VM will not start: \"VT-x is not available\"","Medium","Dev team","A developer installed VirtualBox, but every VM fails with a message about hardware virtualization.",4,"hyper",[["What is the probable cause?",["CPU virtualization (VT-x / AMD-V) is disabled in BIOS/UEFI","The VM has too little disk space allocated","The host OS is missing the latest updates","VirtualBox is not installed with guest additions"],"Virtualization extensions are often disabled by default."],["Where do you enable it?",["In the BIOS/UEFI setup (VT-x / SVM)","In the VM's display settings","In Windows Device Manager","In the host OS power options"],"Reboot into firmware setup, enable it, save, and exit."],["VM boots but is extremely slow. What do you review?",["RAM and CPU cores given to the VM","The VM's snapshot count and age","The host's display driver version","The guest's keyboard layout"],"Over-allocating or under-allocating resources hurts performance."]]);
+T("Conference room Wi-Fi drops constantly","Medium","Office manager","The room is next to many offices. Video calls on 2.4 GHz Wi-Fi freeze every few minutes.",2,"wifirange",[["What is the most useful tool to investigate?",["Wi-Fi analyzer (channels and signal)","Cable tester with a remote unit","Loopback plug on the access point","Multimeter on the power adapter"],"It shows nearby networks, channels and signal strength."],["The analyzer shows 15 networks on channels 1-11 overlapping. What is your best fix?",["Move to 5 GHz or a non-overlapping channel (1, 6 or 11)","Move to channel 4 to avoid the busiest channels","Increase transmit power to maximum","Switch the AP to 802.11b mode"],"Reduce interference by changing band/channel."],["Which is a good extra improvement?",["Add or move an access point closer","Hide the SSID to reduce interference","Lower the AP's transmit power","Switch the security from WPA3 to WEP"],"Better coverage helps. Hiding the SSID is not security or performance."]]);
+T("Receipt printer prints blank slips","Low","Cashier","The point-of-sale thermal printer feeds paper but nothing shows.",3,"printers",[["What is the most likely cause?",["Paper loaded upside down","The print head is out of ink","The paper roll is too wide","The printer driver is outdated"],"Thermal paper is heat-reactive only on one side."],["What should you do?",["Flip the roll so the coated side faces the print head","Replace the print head immediately","Update the printer driver","Raise the printer's heat setting to maximum"],"Thermal printers use no ink, toner or ribbon."],["Prints are still faint after flipping. What next?",["Clean the thermal head, check the paper","Replace the ribbon and re-seat it","Reinstall the driver and reboot it","Fit a wider paper roll in the printer"],"A dirty head or bad paper gives faint output."]]);
+T("Find an unlabeled network cable in the ceiling","Low","Facilities","A cable from the patch panel goes into the ceiling and nobody knows which wall jack it ends at.",2,"tools",[["Which tool pair helps trace the cable?",["Tone generator and toner probe","Crimper and punch-down tool","Loopback plug and multimeter","Cable tester and Wi-Fi analyzer"],"The generator sends a tone; the probe finds the cable."],["After locating it, which tool verifies the cable is wired correctly?",["Cable tester","Loopback plug","Wi-Fi analyzer","Punch-down tool"],"A cable tester checks continuity, shorts, opens and miswires."],["What should you do at the end?",["Label both ends and update the docs","Label only the patch-panel end","Move the cable to a different port","Replace it with a new Cat6a cable"],"Documentation prevents repeated work."]]);
+T("Boss wants test servers by tomorrow, no hardware budget","Medium","Director","The director needs 5 temporary servers for two weeks, without buying equipment.",4,"cloudsvc",[["Which cloud service model fits best?",["IaaS","SaaS","PaaS","DaaS"],"IaaS lets you rent virtual machines on demand."],["Which characteristic makes it cost-effective for a short project?",["Metered, pay-for-use billing","Fixed annual licensing fees","Rapid hardware upgrade cycles","Dedicated on-site support staff"],"You pay only while resources run, then delete them."],["Which deployment model is likely used?",["Public cloud","Private cloud","Hybrid cloud","Community cloud"],"A public cloud provides immediate capacity without capex."]]);
+T("Laptop shuts off at 40 percent battery","High","Priya, field engineer","Priya says: \"It shows 5 percent and then dies at 40 percent. It started after the last charge.\"",1,"battery",[["What is the FIRST check?",["Run a battery health report and compare full charge capacity with design capacity","Reinstall the operating system","Replace the keyboard","Change the wallpaper"],"The report shows wear and the cycle count. Shutting off at 40 percent suggests a failing battery or a bad calibration."],["The report shows full charge capacity at 45 percent of design. What is the next action?",["Replace the battery with a matching part and test it","Keep using it and ignore the shutdowns","Disable the battery in BIOS","Buy a bigger charger"],"A battery this worn should be replaced. Verify with a load test after the change."],["The laptop still shuts off after the new battery. What do you check next?",["Power plan and BIOS battery status, then the charger output","The printer driver","The Wi-Fi channel","The DNS server"],"Check the power settings, BIOS battery status and charger output before escalating."]]);
+T("Blank screen after a Windows update","Medium","Omar, home office","Omar says: \"My PC was fine this morning. I restarted after the update and now the screen stays black.\"",5,null,[["What is your first step?",["Boot into Safe Mode or the recovery menu and check the last update","Reinstall the graphics card","Replace the monitor","Reset the router"],"Safe Mode or recovery lets you roll back the update without losing data."],["In recovery you find the latest update is causing boot loops. What is the best action?",["Uninstall the latest update and pause updates until a fix is released","Delete the user profile","Format the drive now","Install a driver from an unknown website"],"Rolling back the bad update restores boot. Report the problem and check for a fix."],["The PC boots normally again. What do you do before closing the ticket?",["Confirm Omar works and document the rollback","Close the ticket immediately","Turn off Windows updates forever","Replace the SSD"],"Verify the fix with the user, document it, and explain how to handle future updates."]]);
+T("Video call audio cuts out on laptop","Low","Lina, marketing","Lina says: \"My microphone keeps dropping out during calls. My headset works on my phone.\"",5,null,[["What do you check first?",["Whether the correct microphone is selected in the call app and system settings","Reinstall the printer","Replace the battery","Turn off the screen"],"The wrong input device is a common cause. Check the selection first."],["The microphone is correct but audio still cuts out. What is next?",["Check the Wi-Fi signal and bandwidth, then test on wired Ethernet","Buy a new headset","Format the laptop","Change the wallpaper"],"Dropouts often come from a weak wireless link. A wired test isolates it."],["The wired test is clean. What should you recommend?",["Update the audio driver and set the power plan to high performance","Replace the monitor","Remove all USB devices permanently","Turn off the call app for good"],"Driver and power settings can cut audio. Test a full call after the change."]]);
+T("Shared scanner sends files to the wrong folder","Medium","Costa, accounting","Accounting says: \"Our scans land in a folder from two years ago, not the shared one.\"",2,null,[["What is the first thing to check?",["The scan-to-folder destination and the account used on the scanner","Replace the scanner glass","Reinstall Windows","Buy a new scanner"],"Scan destinations are stored in the device settings. Check the path first."],["The path is correct but scans still go to the old folder. What is next?",["Update the saved address book and remove the old entry","Restart the router","Clean the feeder rollers","Change the printer toner"],"Old saved destinations stay in the address book. Update it and retest."],["A test scan now lands in the right folder. What is the closing step?",["Confirm with the user and document the new destination","Close the ticket without testing","Ask for a new scanner","Delete all folders"],"Confirm with the user and document the change."]]);
+T("Phone cannot reach the internet after a SIM swap","High","Dana, sales","Dana says: \"I swapped SIMs this morning. Calls work but nothing loads on the phone.\"",1,null,[["What is the first check?",["Confirm mobile data is on and the access point name (APN) matches the carrier","Replace the screen","Clear the camera cache","Reset the Bluetooth name"],"Calls can work while data fails. The APN is often reset by a new SIM."],["The APN is correct but data still fails. What is next?",["Restart the phone with airplane mode off, then check the SIM is active with the carrier","Buy a new phone model","Factory reset the phone right away","Replace the charging port"],"Restart the radio, then confirm the line is active. A reset should be the last resort."],["Data works after the carrier activates the line. What closes the ticket?",["Confirm with Dana and document the APN and activation fix","Close the ticket without testing","Ask Dana to switch carriers","Reinstall all apps"],"Verify browsing and document the fix for future SIM swaps."]]);
+
+// ===== App =====
+const CONFIG={brand:'StudyBytes',url:'https://kfjg9pyhz4-svg.github.io/studybytes',emailEndpoint:'',bank:2};
+const LS='aplus_core1_trainer_v1';
+const load=()=>{try{return JSON.parse(localStorage.getItem(LS))||{stats:{},exams:[],tickets:{}}}catch(e){return {stats:{},exams:[],tickets:{}}}};
+let store=load();store.stats=store.stats||{};store.exams=store.exams||[];store.tickets=store.tickets||{};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+function touchStreak(){const t=today(),st=store.streak||{last:'',n:0};if(st.last===t)return;const y=new Date(Date.now()-864e5),ys=y.getFullYear()+'-'+String(y.getMonth()+1).padStart(2,'0')+'-'+String(y.getDate()).padStart(2,'0');st.n=st.last===ys?st.n+1:1;st.last=t;store.streak=st;save();}
+const save=()=>{try{localStorage.setItem(LS,JSON.stringify(store))}catch(e){}};
+const $=s=>document.querySelector(s),app=$('#app');
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=RND()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const L='ABCDEFGH';
+let SS=null,tick=null,ST=null,RND=Math.random;
+const mulberry=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const CHm=(location.hash||'').match(/#c=(\d+)\.(\d+)\.(\d+)/),CH=CHm?{seed:+CHm[1],n:+CHm[2],bank:+CHm[3]}:null;
+
+// ---------- item prep & grading ----------
+function prep(q){
+ const it={q,ans:null,flag:false,checked:false,rec:false};
+ if(q.t==='mc')it.opts=shuffle(q.o.map((t,i)=>({t,ok:i===0})));
+ else if(q.t==='multi'){it.opts=shuffle([...q.right.map(t=>({t,ok:true})),...q.wrong.map(t=>({t,ok:false}))]);it.ans=[];}
+ else if(q.t==='order'){it.items=shuffle(q.steps.map((t,i)=>({t,i})));it.ans=[];}
+ else if(q.t==='match'){it.rights=shuffle(q.pairs.map(p=>p[1]));it.ans=q.pairs.map(()=>'');}
+ return it;}
+function grade(it){const q=it.q;
+ if(q.t==='mc')return it.ans!=null&&it.opts[it.ans].ok;
+ if(q.t==='multi')return it.opts.every((o,i)=>o.ok===it.ans.includes(i));
+ if(q.t==='order')return it.ans.length===q.steps.length&&it.ans.every((v,k)=>v===k);
+ if(q.t==='match')return it.ans.every((v,k)=>v===q.pairs[k][1]);}
+function answered(it){const q=it.q;
+ if(q.t==='mc')return it.ans!=null;if(q.t==='multi')return it.ans.length>0;
+ if(q.t==='order')return it.ans.length===q.steps.length;return it.ans.every(v=>v!=='');}
+function record(it){if(it.rec||!it.q.id)return;it.rec=true;touchStreak();const ok=grade(it),s=store.stats[it.q.id]||{s:0,c:0,l:null};s.s++;if(ok)s.c++;s.l=ok;if(ok)store.xp=(store.xp||0)+10;store.stats[it.q.id]=s;save();}
+
+// ---------- helpers ----------
+const diagHTML=k=>k&&DG[k]?`<div class="diag"><h4>🖼 ${esc(DG[k].title)}</h4>${DG[k].svg}<p>${esc(DG[k].caption)}</p></div>`:'';
+const bar=(p,c)=>`<div class="bar"><i style="width:${Math.max(0,Math.min(100,p))}%;background:${c}"></i></div>`;
+const fmt=s=>{s=Math.max(0,s|0);const m=s/60|0;return m+':'+String(s%60).padStart(2,'0')};
+const stopTimer=()=>{if(tick){clearInterval(tick);tick=null}ST=null};
+const clr=()=>{if(tick){clearInterval(tick);tick=null}};
+function domStats(){const r={};for(const d in DOMAINS)r[d]={s:0,c:0};POOL.forEach(q=>{const st=store.stats[q.id];if(st){r[q.d].s+=st.s;r[q.d].c+=st.c}});return r;}
+const leastSeen=arr=>shuffle(arr).sort((a,b)=>((store.stats[a.id]||{}).s||0)-((store.stats[b.id]||{}).s||0));
+const weakPool=()=>POOL.filter(q=>{const s=store.stats[q.id];return s&&s.s>0&&(s.l===false||s.c/s.s<.6)});
+function ask(msg,yes){const d=document.createElement('div');d.style.cssText='position:fixed;inset:0;background:#000a;display:grid;place-items:center;z-index:99';
+ d.innerHTML=`<div class="card" style="max-width:420px"><p style="margin-top:0;font-size:17px">${esc(msg)}</p><div class="row"><span class="sp"></span><button id="mn">Cancel</button><button class="pri" id="my">OK</button></div></div>`;
+ document.body.appendChild(d);d.querySelector('#mn').onclick=()=>d.remove();d.querySelector('#my').onclick=()=>{d.remove();yes()};}
+function leave(fn){if(SS&&SS.mode==='exam'&&!SS.done)ask('Leave the exam? Your progress in this exam will be lost.',fn);else fn();}
+
+// ---------- MASCOT: BYTE ----------
+function byte(mood='happy',w=72){
+ const m={happy:'<path d="M27 46 Q36 55 45 46" stroke="#0b1020" stroke-width="3" fill="none" stroke-linecap="round"/>',cheer:'<path d="M24 43 Q36 62 48 43 Z" fill="#0b1020"/>',sad:'<path d="M27 52 Q36 44 45 52" stroke="#0b1020" stroke-width="3" fill="none" stroke-linecap="round"/>',think:'<circle cx="36" cy="49" r="4" fill="#0b1020"/>'}[mood];
+ const py=mood==='sad'?35:32;
+ const pins=[0,1,2,3].map(i=>`<rect x="6" y="${20+i*9}" width="9" height="4" rx="2" fill="#94a3b8"/><rect x="57" y="${20+i*9}" width="9" height="4" rx="2" fill="#94a3b8"/>`).join('');
+ return `<svg viewBox="0 0 72 72" width="${w}" height="${w}" style="flex:none">${pins}<rect x="14" y="12" width="44" height="48" rx="11" fill="#3b82f6"/><rect x="18" y="16" width="36" height="8" rx="4" fill="#60a5fa" opacity=".5"/><circle cx="28" cy="32" r="6.5" fill="#fff"/><circle cx="44" cy="32" r="6.5" fill="#fff"/><circle cx="28" cy="${py}" r="3" fill="#0b1020"/><circle cx="44" cy="${py}" r="3" fill="#0b1020"/>${m}${mood==='cheer'?'<text x="4" y="14" font-size="12" style="fill:#facc15">✦</text><text x="58" y="12" font-size="12" style="fill:#facc15">✦</text>':''}</svg>`;}
+const QOK=['Nailed it!','Byte-sized win!','Boot sequence: success.','You are on fire!','Clean install. No errors.'],QNO=['Blue screen moment! Check the diagram.','Cache miss. Try again!','Error 404: answer not found.','Reboot and retry, you got this.','Not quite, learn it once and it sticks.'];
+const pick=a=>a[Math.random()*a.length|0];
+const RANKS=[[0,'Intern'],[150,'Help Desk Rookie'],[500,'Tier 1 Tech'],[1000,'Network Wizard'],[2000,'Hardware Hero'],[3500,'A+ Legend']];
+function rankInfo(xp){let i=0;RANKS.forEach((r,k)=>{if(xp>=r[0])i=k});const c=RANKS[i],n=RANKS[i+1];return{name:c[1],xp,next:n?n[0]:null,nn:n?n[1]:'',p:n?100*(xp-c[0])/(n[0]-c[0]):100};}
+function rankHTML(){const r=rankInfo(store.xp||0);return `<div class="card row" style="margin:0 0 16px;gap:16px">${byte('happy',64)}<div class="sp"><b>Rank: ${r.name}</b> <span class="mut sm">${r.xp} XP${r.next?' &middot; '+(r.next-r.xp)+' XP to '+r.nn:''}</span>${bar(r.p,'var(--ac)')}</div></div>`;}
+const chalHTML=()=>CH?`<div class="card" style="border-color:var(--warn);margin:0 0 16px"><b>🏆 You have been challenged!</b> Take the same ${CH.n}-question exam as your friend and compare scores. ${CH.bank!==CONFIG.bank?'<span class="mut sm">(Different question-bank version: the exam may differ.)</span>':''} <button class="pri" data-act="startChallenge">Accept</button></div>`:'';
+
+// ---------- DAILY QUESTION ----------
+let DQ=null;
+function dailyQ(){const t=today();if(DQ&&DQ.t===t)return DQ;const mc=POOL.filter(q=>q.t==='mc'),day=Math.floor(Date.now()/864e5);DQ={t,it:prep(mc[(day*7)%mc.length]),done:store.daily&&store.daily.date===t};return DQ;}
+function dailyHTML(){const d=dailyQ(),it=d.it,q=it.q;
+ if(d.done&&it.ans==null)return `<div class="card" style="margin:0 0 16px"><b>🎯 Question of the day</b> <span class="pill">done ✔ ${store.daily.ok?'correct':'missed'}</span><p class="mut sm" style="margin:6px 0 0">Come back tomorrow for a new one.</p></div>`;
+ const locked=d.done;
+ return `<div class="card" style="margin:0 0 16px"><div class="row"><b>🎯 Question of the day</b><span class="sp"></span><span class="pill">${DOMAINS[q.d].n}</span></div><div class="qtext">${esc(q.q)}</div>${it.opts.map((o,i)=>{let c='opt';if(locked){if(o.ok)c+=' right';else if(it.ans===i)c+=' wrong'}return `<div class="${c}" ${locked?'':`data-act="dpick" data-i="${i}"`}><b>${L[i]}</b><span>${esc(o.t)}</span></div>`}).join('')}${locked?fbHTML(it):''}</div>`;}
+
+// ---------- HOME ----------
+function home(){
+ stopTimer();SS=null;const ds=domStats(),seen=Object.keys(store.stats).length,w=weakPool().length;
+ const ex=store.exams.slice(-5).reverse();
+ app.innerHTML=`<h2>Welcome back 👋</h2><p class="mut">${store.streak&&store.streak.n?'🔥 '+store.streak.n+'-day streak &middot; ':''}CompTIA A+ Core 1 (220-1201). Exam: 90 questions, 90 minutes, pass = 675 / 900. ${POOL.length} questions, ${TICKETS.length} tickets, ${Object.keys(DG).length} visual lessons.</p>
+ ${rankHTML()}${chalHTML()}${dailyHTML()}
+ <div class="grid g3" style="margin:18px 0">
+  <div class="card click" data-act="miniExam"><div style="font-size:34px">⚡</div><h3>Mini exam</h3><p class="mut sm">30 questions, 30 min. A quick scored check when you have less time.</p></div>
+  <div class="card click" data-act="startExam"><div style="font-size:34px">⏱</div><h3>Full practice exam</h3><p class="mut sm">90 questions, 90 min timer, mixed domains, results + visual review.</p></div>
+  <div class="card click" data-act="survive"><div style="font-size:34px">❤️</div><h3>Survive mode</h3><p class="mut sm">3 lives. How many can you answer before they run out?</p></div>
+  <div class="card click" data-act="stream"><div style="font-size:34px">📺</div><h3>Stream mode</h3><p class="mut sm">You vs Chat, countdown timer and keyboard controls for live shows.</p></div>
+  <div class="card click" data-act="tickets"><div style="font-size:34px">🎫</div><h3>Help-desk tickets</h3><p class="mut sm">${TICKETS.length} real-world scenarios. Decide the next step like on the job.</p></div>
+  <div class="card click" data-act="library"><div style="font-size:34px">🖼</div><h3>Visual library</h3><p class="mut sm">All the diagrams in one place: ports, RAID, Wi-Fi, printers, cloud...</p></div>
+ </div>
+ <div class="card"><h3 style="margin-top:0">Practice by domain <span class="mut sm">(10 questions, instant feedback with a diagram)</span></h3>
+  <div class="grid g2" style="gap:12px">${Object.keys(DOMAINS).map(d=>{const D=DOMAINS[d],s=ds[d],p=s.s?Math.round(100*s.c/s.s):0;return `<div class="card click" style="padding:14px;background:var(--card2)" data-act="practice" data-d="${d}"><div class="row"><b>${d}. ${D.n}</b><span class="sp"></span><span class="pill">${D.w}% of exam</span></div>${bar(p,D.c)}<div class="sm mut" style="margin-top:6px">${s.s?`${p}% correct (${s.c}/${s.s})`:'not started'}</div></div>`}).join('')}</div>
+  <div class="row" style="margin-top:14px;flex-wrap:wrap"><button class="pri" data-act="practice" data-d="all">Mixed practice (10)</button><button data-act="practice" data-d="weak" ${w?'':'disabled'}>Weak spots (${w})</button><span class="mut sm">Questions answered at least once: ${seen}/${POOL.length}</span></div></div>
+ <div class="card" style="margin-top:16px"><h3 style="margin-top:0">Recent exams</h3>${ex.length?ex.map(e=>`<div class="row" style="padding:6px 0"><span class="sm mut" style="min-width:150px">${new Date(e.date).toLocaleString()}</span><b class="${e.score>=675?'pass':'fail'}" style="min-width:60px">${e.score}</b><div class="sp">${bar(e.score/9,e.score>=675?'var(--ok)':'var(--bad)')}</div><span class="sm mut">${e.score>=675?'PASS':'not yet'}</span></div>`).join(''):'<p class="mut">No exam taken yet. Start with domain practice, then try a full exam.</p>'}
+  <p class="sm mut">Scores are an estimate (100 + 800 x % correct). The real exam uses scaled scoring.</p>
+  <div class="row" style="flex-wrap:wrap"><button data-act="export" class="sm">Export progress</button><button data-act="import" class="sm">Import progress</button><button data-act="reset" class="sm">Reset all progress</button></div><input type="file" id="imp" accept=".json" style="display:none"></div>${CONFIG.emailEndpoint?`<div class="card" style="margin-top:16px"><h3 style="margin-top:0">📬 Get new questions &amp; study tips</h3><div class="row" style="flex-wrap:wrap"><input type="email" id="em" placeholder="you@email.com" style="flex:1;min-width:200px;background:#0b1020;color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:9px 14px;font-size:15px"><button class="pri" data-act="subscribe">Subscribe</button></div><p class="sm mut" id="emmsg" style="margin:6px 0 0">Optional. No spam, unsubscribe any time.</p></div>`:''}`;
+ const imp=$('#imp');if(imp)imp.onchange=()=>{const f=imp.files[0];if(!f)return;f.text().then(t=>{try{const o=JSON.parse(t);store={stats:o.stats||{},exams:o.exams||[],tickets:o.tickets||{},streak:o.streak,daily:o.daily};save();home();}catch(e){alert('Not a valid progress file.')}})};
+}
+
+// ---------- SESSIONS ----------
+function startSession(o){SS=Object.assign({i:0,done:false},o);render();}
+function startExam(n=90,seed){if(n!==30)n=90;
+ const cnt={};Object.keys(DOMAINS).forEach(d=>cnt[d]=DOMAINS[d].w);if(n===30){cnt[1]=4;cnt[2]=7;cnt[3]=7;cnt[4]=3;cnt[5]=9;}
+ seed=seed||((Math.random()*2**30)|0)+1;RND=mulberry(seed);
+ const q=shuffle(Object.keys(cnt).flatMap(d=>shuffle(POOL.filter(x=>x.d==d)).slice(0,cnt[d])));const items=q.map(prep);RND=Math.random;
+ stopTimer();startSession({mode:'exam',seed,title:n===30?'Mini exam':'Practice exam',items,end:Date.now()+n*60*1000,t0:Date.now()});
+ tick=setInterval(()=>{const el=$('#timer');if(!SS||SS.mode!=='exam'||SS.done){stopTimer();return}const r=(SS.end-Date.now())/1000;if(r<=0){finishExam(true);return}if(el){el.textContent=fmt(r);el.classList.toggle('low',r<600)}},1000);
+}
+function startPractice(d){
+ let pool;if(d==='all')pool=POOL;else if(d==='weak')pool=weakPool();else pool=POOL.filter(q=>q.d==d);
+ const q=leastSeen(pool).slice(0,10);if(!q.length)return;
+ startSession({mode:'practice',title:d==='all'?'Mixed practice':d==='weak'?'Weak spots':'Practice: '+DOMAINS[d].n,items:shuffle(q).map(prep)});
+}
+function openTicket(id){
+ const t=TICKETS.find(x=>x.id==id);
+ startSession({mode:'ticket',ticket:t,title:'Ticket #'+(1000+t.id)+': '+t.title,items:t.stages.map(s=>prep({t:'mc',q:s[0],o:s[1],e:s[2],g:t.g,d:t.d}))});
+}
+
+// ---------- QUESTION RENDER ----------
+function optsHTML(it,locked){const q=it.q;
+ if(q.t==='mc'||q.t==='multi'){
+  return it.opts.map((o,i)=>{const sel=q.t==='mc'?it.ans===i:it.ans.includes(i);let c='opt';
+   if(locked){if(o.ok)c+=' right';else if(sel)c+=' wrong';}else if(sel)c+=' sel';
+   return `<div class="${c}" data-act="pick" data-i="${i}"><b>${q.t==='multi'?(sel?'✔':''):L[i]}</b><span>${esc(o.t)}${locked&&sel?' <span class="sm mut">(your answer)</span>':''}</span></div>`}).join('');}
+ if(q.t==='order'){
+  const order=locked?[...it.ans.map(v=>it.items.find(x=>x.i===v)),...it.items.filter(x=>!it.ans.includes(x.i))]:it.items;
+  return `<p class="mut sm">Click the steps in the correct order (click a numbered step to remove it).</p>`+order.map((x,k)=>{const pos=it.ans.indexOf(x.i);let c='opt order-item'+(pos>=0?' picked':'');
+   if(locked)c+=(pos===x.i?' right':' wrong');
+   return `<div class="${c}" data-act="opick" data-i="${x.i}"><span class="num">${pos>=0?pos+1:''}</span><span>${esc(x.t)}</span></div>`}).join('')+(locked?'':`<button class="sm" data-act="oreset">Reset order</button>`);}
+ if(q.t==='match'){
+  return `<p class="mut sm">Choose the matching description for each item.</p>`+q.pairs.map((p,k)=>{const v=it.ans[k],ok=v===p[1];
+   return `<div class="mrow"><span>${esc(p[0])}</span><select data-m="${k}" ${locked?'disabled':''}><option value="">- choose -</option>${it.rights.map(r=>`<option ${v===r?'selected':''}>${esc(r)}</option>`).join('')}</select>${locked?(ok?'<b class="pass">✔</b>':`<b class="fail">✘</b> <span class="sm">${esc(p[1])}</span>`):''}</div>`}).join('');}
+}
+function fbHTML(it){const q=it.q,ok=grade(it);
+ let extra='';if(q.t==='order')extra=`<p><b>Correct order:</b> ${q.steps.map((s,i)=>`${i+1}. ${esc(s)}`).join(' &rarr; ')}</p>`;
+ return `<div class="fb ${ok?'good':'bad'}"><div class="row" style="align-items:flex-start;gap:14px">${byte(ok?'cheer':'sad',60)}<div><b>${ok?'✔ '+pick(QOK):(answered(it)?'✘ '+pick(QNO):'✘ Not answered')}</b><p style="margin:6px 0 0">${esc(q.e)}</p>${extra}</div></div></div>`+diagHTML(q.g);}
+
+function render(){
+ if(!SS)return home();
+ const it=SS.items[SS.i],q=it.q,n=SS.items.length,exam=SS.mode==='exam',review=SS.mode==='review';
+ const locked=review||(!exam&&it.checked);
+ const D=DOMAINS[q.d];
+ let h='';
+ if(SS.mode==='ticket'){const t=SS.ticket;h+=`<div class="card ticket ${t.pri}" style="margin-bottom:14px"><div class="row"><b>🎫 #${1000+t.id} - ${esc(t.title)}</b><span class="sp"></span><span class="pill">Priority: ${t.pri}</span></div><div class="sm mut">From: ${esc(t.user)}</div><p style="margin:8px 0 0">${esc(t.story)}</p></div>`;}
+ h+=`<div class="card"><div class="qhead"><span class="pill" style="border-color:${D.c};color:${D.c}">${SS.mode==='ticket'?'Ticket step':D.n}</span><b>${SS.mode==='ticket'?'Step':'Question'} ${SS.i+1}${SS.mode==='survive'?'':' / '+n}</b>${SS.mode==='survive'?`<span style="letter-spacing:2px">${'❤️'.repeat(Math.max(0,SS.lives))}${'🖤'.repeat(3-Math.max(0,SS.lives))}</span><span class="pill">streak ${SS.streak}</span>`:''}${it.flag?'<span class="pill" style="color:var(--warn)">⚑ flagged</span>':''}<span class="sp"></span>${exam?`<span class="timer" id="timer">${fmt((SS.end-Date.now())/1000)}</span>`:''}${review?'<span class="pill">Review</span>':''}</div>
+ <div class="qtext">${esc(q.q)}</div>${q.t==='multi'?'<p class="mut sm">Select all that apply.</p>':''}${optsHTML(it,locked)}`;
+ if(locked)h+=fbHTML(it);
+ h+=`<div class="row" style="margin-top:16px;flex-wrap:wrap">`;
+ if(exam){h+=`<button data-act="prev" ${SS.i?'':'disabled'}>◀ Prev</button><button data-act="flag">⚑ ${it.flag?'Unflag':'Flag'}</button><span class="sp"></span>${SS.i<n-1?'<button class="pri" data-act="next">Next ▶</button>':''}<button class="ok" data-act="finish">Finish exam</button>`;}
+ else if(review){h+=`<button data-act="prev" ${SS.i?'':'disabled'}>◀ Prev</button><span class="sp"></span><button data-act="results">Back to results</button><button class="pri" data-act="next" ${SS.i<n-1?'':'disabled'}>Next ▶</button>`;}
+ else{h+=`<span class="sp"></span>`;if(!it.checked)h+=`<button class="pri" data-act="check" ${answered(it)?'':'disabled'}>Check answer</button>`;else h+=`<button class="pri" data-act="next">${SS.mode==='survive'&&SS.lives<=0?'Game over ▶':SS.i<n-1?'Next ▶':'Finish ✓'}</button>`;}
+ h+=`</div></div>`;
+ if(exam){h+=`<div class="card" style="margin-top:14px"><b class="sm">Question navigator</b> <span class="sm mut">(blue = answered, orange = flagged)</span><div class="nav">${SS.items.map((x,i)=>`<button data-act="goto" data-i="${i}" class="${answered(x)?'done':''} ${x.flag?'flag':''} ${i===SS.i?'cur':''}">${i+1}</button>`).join('')}</div></div>`;}
+ app.innerHTML=h;window.scrollTo(0,0);
+}
+
+// ---------- FINISH / RESULTS ----------
+function finishExam(auto){
+ if(!auto){const un=SS.items.filter(x=>!answered(x)).length;return ask(un?un+' question(s) unanswered. Finish the exam anyway?':'Finish the exam and see your score?',()=>doFinish());}
+ doFinish();}
+function doFinish(){
+ stopTimer();SS.done=true;SS.items.forEach(record);
+ const by={};Object.keys(DOMAINS).forEach(d=>by[d]=[0,0]);let c=0;
+ SS.items.forEach(x=>{const ok=grade(x);by[x.q.d][1]++;if(ok){by[x.q.d][0]++;c++}});
+ const score=Math.round(100+800*c/SS.items.length);
+ store.exams.push({date:Date.now(),score,c,n:SS.items.length,by,dur:Math.round((Date.now()-SS.t0)/1000)});save();
+ SS.mode='review';SS.result={score,c,by,dur:Math.round((Date.now()-SS.t0)/1000),n:SS.items.length};results();
+}
+function results(){
+ const R=SS.result;SS.mode='review';
+ const miss=SS.items.map((x,i)=>[x,i]).filter(([x])=>!grade(x));
+ app.innerHTML=`<div class="card"><div class="score"><div><div class="mut sm">Estimated score</div><div class="big ${R.score>=675?'pass':'fail'}">${R.score} <span class="sm mut">/ 900</span></div><b class="${R.score>=675?'pass':'fail'}">${R.score>=675?'PASS (675 needed)':'Not yet - 675 needed'}</b></div><div>${byte(R.score>=675?'cheer':R.score>=500?'think':'sad',90)}</div><div><div class="mut sm">Correct</div><div class="big">${R.c}/${R.n}</div></div><div><div class="mut sm">Time used</div><div class="big">${fmt(R.dur)}</div></div></div></div>
+ <div class="card" style="margin-top:14px"><h3 style="margin-top:0">By domain</h3>${Object.keys(DOMAINS).map(d=>{const [a,b]=R.by[d],p=b?Math.round(100*a/b):0;return `<div style="margin:10px 0"><div class="row"><b>${DOMAINS[d].n}</b><span class="sp"></span><span>${a}/${b} (${p}%)</span></div>${bar(p,p>=75?'var(--ok)':p>=60?'var(--warn)':'var(--bad)')}</div>`}).join('')}<p class="sm mut">Aim for 75%+ in every domain. Practice the red ones first.</p></div>
+ <div class="card" style="margin-top:14px"><h3 style="margin-top:0">Missed questions (${miss.length})</h3>${miss.length?miss.map(([x,i])=>`<div class="row" style="padding:6px 0;border-bottom:1px solid var(--bd)"><span class="pill">${DOMAINS[x.q.d].n}</span><span class="sp">${esc(x.q.q.slice(0,110))}${x.q.q.length>110?'...':''}</span><button class="sm" data-act="goto" data-i="${i}">Review</button></div>`).join(''):'<p class="pass">Perfect! Nothing missed.</p>'}
+ <div class="row" style="margin-top:14px"><button class="pri" data-act="goto" data-i="0">Review all answers</button><button data-act="share">📸 Score card</button><button data-act="challenge">🏆 Challenge a friend</button><button data-act="home">Home</button><button data-act="startExam">New exam</button></div></div>`;
+ window.scrollTo(0,0);
+}
+function finishPractice(){
+ const c=SS.items.filter(grade).length,n=SS.items.length;
+ if(SS.mode==='ticket'){const t=SS.ticket,o=store.tickets[t.id]||{best:0,runs:0};o.best=Math.max(o.best,c);o.runs++;store.tickets[t.id]=o;save();}
+ const msg=c===n?'Excellent!':c>=n*.7?'Good job.':'Keep practising - review the diagrams below.';
+ const miss=SS.items.filter(x=>!grade(x));
+ app.innerHTML=`<div class="card"><h2>${SS.mode==='ticket'?'Ticket resolved 🎫':'Session complete'}</h2><div class="big ${c>=n*.7?'pass':'fail'}">${c} / ${n}</div><p>${msg}</p>
+ ${miss.length?`<h3>Review what you missed</h3>${miss.map(x=>`<div class="hint"><b>${esc(x.q.q)}</b><br>${esc(x.q.e)}</div>`).join('')}`:''}
+ ${SS.mode==='ticket'?diagHTML(SS.ticket.g):''}
+ <div class="row" style="margin-top:14px;flex-wrap:wrap"><button class="pri" data-act="home">Home</button>${SS.mode==='ticket'?'<button data-act="tickets">More tickets</button>':''}</div></div>`;
+ SS=null;window.scrollTo(0,0);
+}
+
+// ---------- SURVIVE ----------
+function startSurvive(){stopTimer();startSession({mode:'survive',title:'Survive',items:shuffle(POOL).map(prep),lives:3,ok:0,streak:0,bestStreak:0});}
+function finishSurvive(){const s=SS,best=Math.max((store.survive||{}).best||0,s.ok);store.survive={best};save();const r=rankInfo(store.xp||0);
+ const miss=s.items.filter(x=>x.checked&&!grade(x));
+ app.innerHTML=`<div class="card"><div class="row" style="gap:18px">${byte(s.ok>=10?'cheer':s.ok>=5?'happy':'sad',100)}<div><h2 style="margin:0">Game over</h2><div class="big">${s.ok} correct</div><div class="mut">Best streak ${s.bestStreak} &middot; Personal best ${best} &middot; Rank: ${r.name} (${r.xp} XP)</div></div></div>
+ ${miss.length?`<h3>Review what you missed</h3>${miss.map(x=>`<div class="hint"><b>${esc(x.q.q)}</b><br>${esc(x.q.e)}</div>`).join('')}`:''}
+ <div class="row" style="margin-top:14px;flex-wrap:wrap"><button class="pri" data-act="survive">Play again</button><button data-act="home">Home</button></div></div>`;SS=null;window.scrollTo(0,0);}
+
+// ---------- STREAM MODE ----------
+function startStream(){clr();SS=null;ST={q:shuffle(POOL.filter(q=>q.t==='mc')).map(prep),i:0,phase:'ready',you:null,chat:null,sy:0,sc:0,secs:20,left:20,n:0,yo:false,co:false};streamRender();}
+function sStart(){const s=ST;s.phase='run';s.left=s.secs;clr();tick=setInterval(()=>{if(!ST){clr();return}s.left--;const el=$('#stimer');if(el){el.textContent=s.left;el.classList.toggle('low',s.left<=5)}if(s.left<=0)sReveal();},1000);streamRender();}
+function sReveal(){const s=ST;if(!s||s.phase!=='run')return;clr();const it=s.q[s.i];s.phase='reveal';s.yo=s.you!=null&&it.opts[s.you].ok;s.co=s.chat!=null&&it.opts[s.chat].ok;if(s.yo)s.sy++;if(s.co)s.sc++;if(s.you!=null){it.ans=s.you;record(it);}streamRender();}
+function sNext(){const s=ST;s.i++;if(s.i>=s.q.length){s.q=shuffle(POOL.filter(q=>q.t==='mc')).map(prep);s.i=0;}s.n++;s.phase='ready';s.you=s.chat=null;streamRender();}
+function streamKey(e){const s=ST,k=e.key;if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();
+ if(k===' '){e.preventDefault();if(s.phase==='ready')sStart();else if(s.phase==='run')sReveal();else sNext();return;}
+ if(k==='Escape'){stopTimer();home();return;}
+ if(s.phase==='reveal')return;const it=s.q[s.i];
+ if(/^[a-dA-D]$/.test(k)){const i=L.indexOf(k.toUpperCase());if(i<it.opts.length){s.you=s.you===i?null:i;streamRender();}}
+ else if(/^[1-4]$/.test(k)){const i=+k-1;if(i<it.opts.length){s.chat=s.chat===i?null:i;streamRender();}}}
+function streamRender(){const s=ST,it=s.q[s.i],q=it.q,D=DOMAINS[q.d],rev=s.phase==='reveal';
+ const mood=rev?(s.yo&&s.co?'cheer':(s.yo||s.co)?'happy':'sad'):s.phase==='run'?'think':'happy';
+ const opts=it.opts.map((o,i)=>{let c='opt';if(rev){if(o.ok)c+=' right';else if(s.you===i||s.chat===i)c+=' wrong'}else if(s.you===i)c+=' sel';
+  return `<div class="${c}" ${rev?'':`data-act="spick" data-i="${i}"`}><b>${L[i]}</b><span>${esc(o.t)}</span><span class="sp"></span>${s.you===i?'<span class="pill">🧑 You</span>':''}${s.chat===i?'<span class="pill">💬 Chat</span>':''}</div>`}).join('');
+ const msg=rev?`${s.yo?'You got it!':'You missed it.'} ${s.co?'Chat got it!':'Chat missed it.'}`:s.phase==='run'?'Think fast...':'Press SPACE to start the timer';
+ app.innerHTML=`<div class="stream"><div class="card"><div class="qhead"><span class="pill" style="border-color:${D.c};color:${D.c}">${D.n}</span><b>Question ${s.n+1}</b></div><div class="qtext">${esc(q.q)}</div>${opts}</div>
+ <div class="card side"><div class="score2"><div><div class="mut sm">YOU</div><b>${s.sy}</b></div><div class="vs">vs</div><div><div class="mut sm">CHAT</div><b>${s.sc}</b></div></div>
+ <div class="stimer ${s.phase==='run'&&s.left<=5?'low':''}" id="stimer">${s.phase==='run'?s.left:s.phase==='ready'?s.secs:'⏱'}</div>
+ <div class="row" style="justify-content:center;gap:12px">${byte(mood,84)}</div><p style="text-align:center;font-weight:600">${msg}</p>
+ ${s.phase==='ready'?`<div class="row" style="justify-content:center;gap:6px;flex-wrap:wrap">${[15,20,30].map(n=>`<button class="sm ${s.secs===n?'pri':''}" data-act="ssecs" data-i="${n}">${n}s</button>`).join('')}</div>`:''}
+ ${rev?'':`<div class="mut sm" style="text-align:center;margin-top:8px">Chat chose:</div><div class="row" style="justify-content:center;gap:6px">${it.opts.map((o,i)=>`<button class="sm ${s.chat===i?'pri':''}" data-act="cpick" data-i="${i}">${L[i]}</button>`).join('')}</div>`}
+ <div class="mut sm" style="margin-top:12px;line-height:1.7"><b>SPACE</b> start / reveal / next<br><b>A-D</b> your answer &middot; <b>1-4</b> chat's answer<br><b>Esc</b> exit</div></div></div>
+ ${rev?`<div class="card" style="margin-top:16px"><div class="fb ${s.yo?'good':'bad'}" style="margin:0"><b>${esc(q.e)}</b></div>${diagHTML(q.g)}<div class="row" style="margin-top:12px"><span class="sp"></span><button class="pri" data-act="snext">Next question (Space) ▶</button></div></div>`:''}`;}
+
+// ---------- SCORE CARD (1080x1920, TikTok vertical) ----------
+function scoreCard(R){
+ const c=document.createElement('canvas');c.width=1080;c.height=1920;const x=c.getContext('2d');
+ const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#0b1020');g.addColorStop(1,'#1b2550');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+ x.textAlign='center';x.fillStyle='#e6e9f2';x.font='bold 64px system-ui,sans-serif';x.fillText(CONFIG.brand,540,200);
+ x.fillStyle='#94a3b8';x.font='40px system-ui,sans-serif';x.fillText('CompTIA A+ Core 1 practice exam',540,270);
+ const pass=R.score>=675;x.fillStyle=pass?'#22c55e':'#ef4444';x.font='bold 300px system-ui,sans-serif';x.fillText(R.score,540,640);
+ x.fillStyle='#94a3b8';x.font='48px system-ui,sans-serif';x.fillText('/ 900  (675 to pass)',540,720);
+ x.fillStyle=pass?'#22c55e':'#f59e0b';x.font='bold 84px system-ui,sans-serif';x.fillText(pass?'PASSED ✔':'NOT YET',540,860);
+ x.fillStyle='#e6e9f2';x.font='44px system-ui,sans-serif';x.fillText(R.c+' / '+R.n+' correct',540,940);
+ let y=1060;Object.keys(DOMAINS).forEach(d=>{const [a,b]=R.by[d],p=b?a/b:0;x.textAlign='left';x.fillStyle='#e6e9f2';x.font='36px system-ui,sans-serif';x.fillText(DOMAINS[d].n,90,y);x.textAlign='right';x.fillText(Math.round(p*100)+'%',990,y);
+  x.fillStyle='#0b1020';x.fillRect(90,y+16,900,28);x.fillStyle=p>=.75?'#22c55e':p>=.6?'#f59e0b':'#ef4444';x.fillRect(90,y+16,900*p,28);y+=110;});
+ x.textAlign='center';x.fillStyle='#e6e9f2';x.font='bold 52px system-ui,sans-serif';x.fillText('Can you beat my score?',540,1740);
+ x.fillStyle='#3b82f6';x.font='44px system-ui,sans-serif';x.fillText(CONFIG.url?'Free at '+CONFIG.url:'Free A+ practice exams',540,1810);
+ x.fillStyle='#64748b';x.font='26px system-ui,sans-serif';x.fillText('Independent study tool. Not affiliated with CompTIA.',540,1880);
+ c.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='score-card.png';a.click();});
+}
+
+// ---------- TICKETS & LIBRARY ----------
+function ticketsView(){stopTimer();SS=null;
+ app.innerHTML=`<h2>🎫 Help-desk ticket queue</h2><p class="mut">Each ticket has 3 steps. Pick the best next action, as a technician would.</p><div class="grid g2">${TICKETS.map(t=>{const o=store.tickets[t.id];return `<div class="card click ticket ${t.pri}" data-act="openTicket" data-i="${t.id}"><div class="row"><b>#${1000+t.id}</b><span class="sp"></span><span class="pill">${t.pri}</span></div><h3 style="margin:6px 0">${esc(t.title)}</h3><div class="sm mut">${DOMAINS[t.d].n} &middot; ${o?`best ${o.best}/3, ${o.runs} run(s)`:'not attempted'}</div></div>`}).join('')}</div>`;}
+function libraryView(q=''){stopTimer();SS=null;
+ const keys=Object.keys(DG).filter(k=>(DG[k].title+DG[k].caption).toLowerCase().includes(q.toLowerCase()));
+ app.innerHTML=`<div class="row" style="margin-bottom:14px;flex-wrap:wrap"><h2 style="margin:0">🖼 Visual library</h2><span class="sp"></span><input type="search" id="q" placeholder="Search (RAID, Wi-Fi, port...)" value="${esc(q)}"></div><div class="lib">${keys.map(k=>`<div class="card"><h4 style="margin:0 0 6px">${esc(DG[k].title)}</h4>${DG[k].svg}<p class="sm mut" style="margin:8px 0 0">${esc(DG[k].caption)}</p></div>`).join('')||'<p class="mut">Nothing found.</p>'}</div>`;
+ const inp=$('#q');inp.focus();inp.setSelectionRange(q.length,q.length);inp.oninput=()=>libraryView(inp.value);}
+
+// ---------- EVENTS ----------
+function go(i){SS.i=Math.max(0,Math.min(SS.items.length-1,i));render();}
+document.addEventListener('click',e=>{
+ const el=e.target.closest('[data-act]');if(!el)return;const a=el.dataset.act,i=+el.dataset.i;
+ const it=SS&&SS.items?SS.items[SS.i]:null,locked=SS&&(SS.mode==='review'||(SS.mode!=='exam'&&it&&it.checked));
+ switch(a){
+  case 'home':leave(home);break;
+  case 'tickets':leave(ticketsView);break;
+  case 'library':leave(()=>libraryView());break;
+  case 'startExam':leave(startExam);break;
+  case 'practice':startPractice(el.dataset.d);break;
+  case 'openTicket':openTicket(i);break;
+  case 'reset':ask('Delete all saved progress?',()=>{store={stats:{},exams:[],tickets:{}};save();home();});break;
+  case 'pick':if(locked)break;if(it.q.t==='mc')it.ans=i;else{const k=it.ans.indexOf(i);k<0?it.ans.push(i):it.ans.splice(k,1);}render();break;
+  case 'opick':if(locked)break;{const k=it.ans.indexOf(i);if(k>=0)it.ans.splice(k,1);else it.ans.push(i);}render();break;
+  case 'oreset':it.ans=[];render();break;
+  case 'check':it.checked=true;record(it);if(SS.mode==='survive'){if(grade(it)){SS.ok++;SS.streak++;SS.bestStreak=Math.max(SS.bestStreak,SS.streak);}else{SS.lives--;SS.streak=0;}}render();break;
+  case 'next':if(SS.mode==='survive'){if(SS.lives<=0||SS.i>=SS.items.length-1){finishSurvive();break;}}if(SS.mode==='practice'||SS.mode==='ticket'){if(SS.i>=SS.items.length-1){finishPractice();break;}}go(SS.i+1);break;
+  case 'prev':go(SS.i-1);break;
+  case 'goto':go(i);break;
+  case 'flag':it.flag=!it.flag;render();break;
+  case 'finish':finishExam(false);break;
+  case 'results':results();break;
+  case 'survive':leave(startSurvive);break;
+  case 'stream':leave(startStream);break;
+  case 'spick':{const s=ST;if(s.phase!=='reveal'){s.you=s.you===i?null:i;streamRender();}}break;
+  case 'cpick':{const s=ST;s.chat=s.chat===i?null:i;streamRender();}break;
+  case 'ssecs':ST.secs=i;ST.left=i;streamRender();break;
+  case 'snext':sNext();break;
+  case 'startChallenge':leave(()=>startExam(CH.n,CH.seed));break;
+  case 'challenge':{const link=location.href.split('#')[0]+'#c='+SS.seed+'.'+SS.result.n+'.'+CONFIG.bank,d=document.createElement('div');d.style.cssText='position:fixed;inset:0;background:#000a;display:grid;place-items:center;z-index:99';
+   d.innerHTML=`<div class="card" style="max-width:520px;width:92%"><h3 style="margin-top:0">🏆 Challenge link</h3><p class="mut sm">Anyone who opens this link gets the exact same questions. ${location.protocol==='file:'?'<b>This only works for others once the site is hosted online.</b>':'Share it with your friends and compare scores.'}</p><input id="lk" readonly style="width:100%;background:#0b1020;color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:9px;font-size:14px" value="${link}"><div class="row" style="margin-top:12px"><span class="sp"></span><button id="cp" class="pri">Copy</button><button id="cl">Close</button></div></div>`;
+   document.body.appendChild(d);d.querySelector('#cl').onclick=()=>d.remove();d.querySelector('#cp').onclick=()=>{const i=d.querySelector('#lk');i.select();try{navigator.clipboard.writeText(link)}catch(e){document.execCommand('copy')}d.querySelector('#cp').textContent='Copied ✔'};}break;
+  case 'miniExam':leave(()=>startExam(30));break;
+  case 'share':scoreCard(SS.result);break;
+  case 'dpick':{const d=dailyQ();if(d.done)break;d.it.ans=i;d.done=true;const ok=d.it.opts[i].ok;store.daily={date:today(),ok};touchStreak();save();home();}break;
+  case 'export':{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(store)],{type:'application/json'}));a.download='aplus-progress.json';a.click();}break;
+  case 'import':$('#imp').click();break;
+  case 'subscribe':{const em=$('#em').value.trim(),m=$('#emmsg');if(!/^\S+@\S+\.\S+$/.test(em)){m.textContent='Please enter a valid email.';break;}
+   fetch(CONFIG.emailEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,source:'trainer'})}).then(r=>{m.textContent=r.ok?'Thanks! You are on the list.':'Could not subscribe, try again later.'}).catch(()=>{m.textContent='Could not subscribe, try again later.'});}break;
+ }
+});
+document.addEventListener('change',e=>{const s=e.target.closest('select[data-m]');if(!s||!SS)return;SS.items[SS.i].ans[+s.dataset.m]=s.value;render();});
+document.addEventListener('keyup',e=>{if(ST&&e.key===' ')e.preventDefault()});
+document.addEventListener('keydown',e=>{
+ if(ST&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)){streamKey(e);return}
+ if(!SS||!SS.items||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;const it=SS.items[SS.i];
+ const locked=SS.mode==='review'||(SS.mode!=='exam'&&it.checked);
+ if(!locked&&it.q.t==='mc'&&/^[1-8a-hA-H]$/.test(e.key)){const i=isNaN(e.key)?L.indexOf(e.key.toUpperCase()):+e.key-1;if(i>=0&&i<it.opts.length){it.ans=i;render();}}
+ else if(e.key==='Enter'){const b=document.querySelector('button.pri[data-act="check"]:not([disabled]),button.pri[data-act="next"]:not([disabled])');if(b)b.click();}
+ else if(e.key==='ArrowRight'&&SS.mode!=='practice'&&SS.mode!=='ticket'&&SS.mode!=='survive')go(SS.i+1);
+ else if(e.key==='ArrowLeft'&&SS.mode!=='practice'&&SS.mode!=='ticket'&&SS.mode!=='survive')go(SS.i-1);
+});
+$('#nav-home').onclick=()=>leave(home);
+$('#nav-tickets').onclick=()=>leave(ticketsView);
+$('#nav-lib').onclick=()=>leave(()=>libraryView());
+window.addEventListener('beforeunload',e=>{if(SS&&SS.mode==='exam'&&!SS.done){e.preventDefault();e.returnValue='';}});
+home();
+
+</script></body></html>
